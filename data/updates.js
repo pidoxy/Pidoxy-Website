@@ -1,5 +1,6 @@
 // "Recently" on the home page: dated, typed, newest first. Keep it to real events.
 export const updates = [
+  { date: "Nov 2026", kind: "Training", text: "CAMERA issued my IMAGINE Summer School Certificate of Attendance for the Lagos Analysis group.", href: "/moments#imagine-2026" },
   { date: "Oct 2026", kind: "Paper", text: "When Retrieval Hurts accepted at Africa at NeurIPS 2026.", href: "/research/when-retrieval-hurts" },
   { date: "Oct 2026", kind: "Talk", text: "“From Senses to Systems” at SysConf 2026.", href: "/talks" },
   { date: "Sep 2026", kind: "Teaching", text: "Genesis Cohort of AI for Software Engineering began at The AI Colony Academy.", href: "https://www.theaicolonyacademy.com/courses/ai-for-swe" },

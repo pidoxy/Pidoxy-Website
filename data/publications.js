@@ -57,6 +57,32 @@ export const publications = [
     },
   },
   {
+    title: "Building MRI Capacity in Nigeria: Preliminary Report of the First Onsite Assembly of a Reusable, Low-Field MRI Scanner and Robotic Field-Mapping System in Nigeria",
+    authors: "N. Abdulsalam, J. Emiaka, I. Fadairo, E. Idoko, O. Bolaji, K. Okonkwo, I. Akinleye, M. Ogunlola, S. Adeniyi, J. Mifatu, H. Albert Plante, T. Olusuyi",
+    venue: "ESMRMB 2026, Girona · Poster P449",
+    year: "2026",
+    status: "Conference abstract",
+    featured: false,
+    slug: "building-mri-capacity-in-nigeria",
+    position: "4th author",
+    plain: "The Lagos IMAGINE team assembled a reusable low-field MRI training system and used a three-axis robot to map its magnetic field.",
+    overview: [
+      "I participated in the Analysis group at the Lagos site of CAMERA’s Imaging Without Borders (IMAGINE) Summer School and co-authored the team’s preliminary report, listed as poster P449 in the official ESMRMB 2026 programme.",
+      "During the August Build Lab, our team repeatedly assembled the ERNIE educational scanner and its field-mapping robot. A Python-controlled scan paired gaussmeter readings with spatial coordinates for field analysis and 3D visualisation.",
+      "The preliminary report describes how the Lagos team characterised a reusable system for MRI engineering education. The team identified coil fabrication and magnetic field shimming as next steps toward phantom imaging.",
+    ],
+    findings: [
+      { label: "Field measurements", value: "525", caption: "sampled across a 40 mm diameter spherical volume" },
+      { label: "Mean magnetic field", value: "48.027 mT", caption: "measured after reassembly" },
+      { label: "RMS inhomogeneity", value: "5,441 ppm", caption: "reported for the best-performing scan" },
+    ],
+    method: ["Assemble ERNIE magnet", "Map the field with a three-axis robot", "Analyse field strength and uniformity"],
+    links: {
+      programme: "https://api.mycongressonline.net/api-Congress-agenda.html?key=ab10c6a3e4ba4db1629057c3d8dca3e66653b897&lang=en&record=9eeac4ff-6410-8fee-6cf2-692da00b85e5#:~:text=P449%20Building%20MRI%20Capacity",
+    },
+    extraLinks: [{ label: "Lagos Build Lab", href: "/moments#imagine-2026" }],
+  },
+  {
     title: "SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays",
     authors:
       "I. Abolade, E. Idoko, S. Odelola, P. Omoigui, A. Adebanwo, A. M. Iorumbur, U. Anazodo, A. Crimi, R. Confidence",
@@ -91,6 +117,15 @@ export const publications = [
 // additional publication records.
 export const researchActivity = [
   {
+    date: "Nov 2026",
+    title: "IMAGINE 2026 Certificate of Attendance",
+    note: "CAMERA issued the certificate on 3 November 2026, recognising my participation in the Analysis group of the Imaging Without Borders Summer School in Lagos.",
+    links: [
+      { label: "Certificate of Attendance (PDF)", href: "/documents/imagine-2026-certificate-of-attendance.pdf" },
+      { label: "Lagos Build Lab", href: "/moments#imagine-2026" },
+    ],
+  },
+  {
     date: "Oct 2026",
     title: "When Retrieval Hurts accepted at Africa at NeurIPS 2026",
     note: "Our paper on retrieval-induced hallucination in chest X-ray report generation was accepted at Africa at NeurIPS 2026.",
@@ -116,12 +151,12 @@ export const researchActivity = [
   },
   {
     date: "Aug 2026",
-    title: "IMAGINE 2026 - Imaging Without Borders MRI Build Lab",
-    note: "Completed CAMERA MRI Africa and MAI Lab's IMAGINE training as part of the Lagos cohort. The cohort's onsite Build Lab assembled a low-field MRI scanner and a robotic field-mapping system in Nigeria, leading to a preliminary report accepted for poster presentation at ESMRMB Congress 2026.",
+    title: "IMAGINE 2026 · Lagos MRI Build Lab",
+    note: "Joined the Analysis group at the Medical Artificial Intelligence Lab for CAMERA’s hands-on training in low-field MRI. The Lagos team assembled the ERNIE educational scanner and characterised its magnetic field with a robotic mapping system.",
     links: [
       {
-        label: "LinkedIn post",
-        href: "https://www.linkedin.com/feed/update/urn:li:activity:7507753718310793216/",
+        label: "ESMRMB poster P449",
+        href: "/research/building-mri-capacity-in-nigeria",
       },
     ],
   },

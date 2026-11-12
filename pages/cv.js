@@ -163,7 +163,7 @@ const cv = {
     },
   ],
 
-  // The three papers come from data/publications.js so statuses never drift;
+  // The publications come from data/publications.js so statuses never drift;
   // these are the extra CV-only entries.
   extraPublications: [
     {

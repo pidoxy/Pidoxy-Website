@@ -106,10 +106,10 @@ export default function Research() {
 
       {/* Papers */}
       <section className={`container ${s.section}`} aria-labelledby="papers">
-        <SectionHeader index="01" label="Publications" title="Papers" id="papers" />
+        <SectionHeader index="01" label="Publications" title="Papers and abstracts" id="papers" />
         <ol className={s.pubList}>
           {publications.map((p) => (
-            <li key={p.slug} className={s.pub} data-reveal>
+            <li key={p.slug} className={p.figure ? s.pub : `${s.pub} ${s.pubWithoutFigure}`} data-reveal>
               <div className={s.pubYear}>
                 <span className={s.pubYearNum}>{p.year}</span>
                 <StatusPill status={p.status} />
@@ -132,9 +132,11 @@ export default function Research() {
                   ))}
                 </div>
               </div>
-              <SmartLink href={`/research/${p.slug}`} className={s.pubThumb} aria-hidden="true" tabIndex={-1}>
-                <Image src={p.figure.src} alt="" fill sizes="220px" quality={70} />
-              </SmartLink>
+              {p.figure ? (
+                <SmartLink href={`/research/${p.slug}`} className={s.pubThumb} aria-hidden="true" tabIndex={-1}>
+                  <Image src={p.figure.src} alt="" fill sizes="220px" quality={70} />
+                </SmartLink>
+              ) : null}
             </li>
           ))}
         </ol>

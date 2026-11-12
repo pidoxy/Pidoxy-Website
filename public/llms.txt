@@ -24,6 +24,7 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 
 - [When Retrieval Hurts: Measuring and Explaining Retrieval-Induced Hallucination in Chest X-ray Report Generation](https://www.pidoxy.com/research/when-retrieval-hurts): Africa at NeurIPS 2026, 2026. Accepted. When does retrieval make a radiology report worse? We measure it, and trace the cause.
 - [VAMAE: Vessel-Aware Masked Autoencoders for OCT Angiography](https://www.pidoxy.com/research/vamae): 28th International Conference on Pattern Recognition (ICPR 2026), 2026. Presented. Teaching masked autoencoders where the vessels are: vesselness and skeleton priors guide pre-training for OCT angiography.
+- [Building MRI Capacity in Nigeria: Preliminary Report of the First Onsite Assembly of a Reusable, Low-Field MRI Scanner and Robotic Field-Mapping System in Nigeria](https://www.pidoxy.com/research/building-mri-capacity-in-nigeria): ESMRMB 2026, Girona · Poster P449, 2026. Conference abstract. The Lagos IMAGINE team assembled a reusable low-field MRI training system and used a three-axis robot to map its magnetic field.
 - [SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays](https://www.pidoxy.com/research/sharpxr): MIRASOL Workshop, MICCAI 2025, pp. 83–92, 2025. Published. Structure-preserving denoising that lifts downstream pneumonia classification from 88.8% to 92.5%.
 
 ## Current roles

@@ -148,6 +148,11 @@
 .pub:last-child {
   border-bottom: 1px solid var(--rule);
 }
+@media (min-width: 901px) {
+  .pubWithoutFigure {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+}
 .pubYear {
   display: grid;
   gap: 10px;
