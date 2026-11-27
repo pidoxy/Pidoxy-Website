@@ -78,6 +78,7 @@ export const publications = [
     ],
     method: ["Assemble ERNIE magnet", "Map the field with a three-axis robot", "Analyse field strength and uniformity"],
     links: {
+      doi: "https://doi.org/10.5281/zenodo.24597475",
       programme: "https://api.mycongressonline.net/api-Congress-agenda.html?key=ab10c6a3e4ba4db1629057c3d8dca3e66653b897&lang=en&record=9eeac4ff-6410-8fee-6cf2-692da00b85e5#:~:text=P449%20Building%20MRI%20Capacity",
     },
     extraLinks: [{ label: "Lagos Build Lab", href: "/moments#imagine-2026" }],

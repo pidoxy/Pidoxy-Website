@@ -79,6 +79,6 @@ export const stage = {
     { role: "Instructor", event: "AI Colony", date: "Jul 2026" },
     { role: "Host", event: "M.A.R.K", date: "May 2026" },
   ],
-  latest: { text: "Latest: “From Senses to Systems” at SysConf 2026, recording available.", href: "https://www.youtube.com/watch?v=nDVWoPTkgyU" },
+  latest: { text: "Latest: “From Senses to Systems” at SysConf 2026, recording available.", href: "https://www.youtube.com/watch?v=vGY4IhW2r04" },
   video: { title: "I spent 2 weeks learning computer vision in Ghana", meta: "Video · ACVSS 2026 · Accra", href: "https://www.youtube.com/watch?v=B3tcyaODznE", image: "/images/talks/acvss-vlog.jpg" },
 };

@@ -39,7 +39,7 @@ export const talks = [
     links: [
       {
         label: "Watch Recording",
-        href: "https://www.youtube.com/watch?v=nDVWoPTkgyU",
+        href: "https://www.youtube.com/watch?v=vGY4IhW2r04",
         external: true,
         type: "video",
       },
