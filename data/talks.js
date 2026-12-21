@@ -1,6 +1,18 @@
 // Talks, hosting, and speaking.
 export const talks = [
   {
+    title: "When Retrieval Hurts",
+    event: "Africa in AI Workshop at NeurIPS 2026 · Virtual",
+    role: "Oral 2.4",
+    date: "Dec 2026",
+    description: "I presented our study of how a retrieved chest X-ray can lead a model to copy findings from another patient into a report.",
+    links: [
+      { label: "NeurIPS", href: "https://neurips.cc/virtual/2026/poster/180540" },
+      { label: "Workshop schedule", href: "https://africainai.mailab.io/schedule" },
+      { label: "Paper and results", href: "/research/when-retrieval-hurts" },
+    ],
+  },
+  {
     title: "AI for Software Engineering",
     event: "The AI Colony Academy · Genesis Cohort",
     image: "https://res.cloudinary.com/pidoxy/image/upload/v1792895696/site/talks/ai-for-swe.png",
@@ -37,6 +49,11 @@ export const talks = [
       "What biological perception teaches us about multimodal AI: from vultures that find gas leaks by smell to sensor placement, cost and active perception, and why a sensing system is only as good as its verification. Delivered 2 October 2026, with an interactive demo, Leak Desk.",
     tags: ["Conference", "Multimodal AI", "Perception"],
     links: [
+      {
+        label: "Speaker announcement",
+        href: "https://x.com/sysconf_/status/2105209799893758370",
+        external: true,
+      },
       {
         label: "Watch Recording",
         href: "https://www.youtube.com/watch?v=vGY4IhW2r04",
@@ -82,6 +99,16 @@ export const talks = [
     ],
   },
   {
+    title: "Designing Accessible AI for All",
+    event: "Enovate Lab · Virtual multi-stakeholder forum",
+    role: "Expert Panelist",
+    date: "Aug 2026",
+    description:
+      "Invited as an expert panelist to discuss how developers and practitioners can move from the idea of inclusive AI to building tools that remove real access barriers, drawing on speech, language and computer-vision work.",
+    tags: ["Panel", "Accessibility", "Inclusive AI"],
+    links: [],
+  },
+  {
     title: "M.A.R.K Internship Initiative",
     image: "/images/talks/mark-2026.jpg",
     event: "CISA UNILAG × NACOS UNILAG",
@@ -121,7 +148,7 @@ export const talks = [
     image: "https://res.cloudinary.com/pidoxy/image/upload/v1792895692/site/talks/attention-walkthrough.jpg",
     event: "Student Researchers Session",
     role: "Speaker",
-    date: "2026",
+    date: "30 Jan 2026",
     description:
       "A beginner-friendly walkthrough of the landmark Transformer paper for early student researchers, breaking down self-attention, multi-head attention, and positional encoding with intuitive explanations.",
     tags: ["Deep Learning", "NLP", "Transformers", "Research"],

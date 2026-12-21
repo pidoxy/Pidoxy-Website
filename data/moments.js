@@ -76,6 +76,7 @@ export const moments = [
       "It's an intensive gathering of African students with 15+ scientists from around the world: lectures, hands-on sessions, and mentoring across advanced vision architectures, diffusion models, self-supervised and multimodal learning, 3D vision, world models, fairness, and ethics.",
     ],
     links: [
+      { label: "ACVSS on my video", href: "https://x.com/ACVSS_AI/status/2086747633037803902", type: "external" },
       { label: "About ACVSS", href: "https://www.acvss.ai/", type: "external" },
     ],
   },

@@ -6,6 +6,7 @@ import { Button, Chip, SectionHeader, StatusPill, Readout, SmartLink, uiStyles a
 import { Authors, Figure, Timeline, innerStyles as s } from "../components/inner";
 import { profile, aboutFacts } from "../data/profile";
 import { personId } from "../data/seo";
+import { service } from "../data/experience";
 import { publications, researchActivity, openWork } from "../data/publications";
 import { LINK_LABELS, LINK_ORDER } from "../lib/pubLinks";
 
@@ -18,7 +19,7 @@ export default function Research() {
     <Layout>
       <Meta
         title="Research"
-        description="Research by Emmanuel Idoko in medical imaging, computer vision, self-supervised learning and retrieval-augmented systems: When Retrieval Hurts (Africa at NeurIPS 2026), VAMAE (ICPR 2026) and SharpXR (MIRASOL Workshop, MICCAI 2025)."
+        description="Research by Emmanuel Idoko in medical imaging, computer vision, self-supervised learning and retrieval-augmented systems: When Retrieval Hurts (Africa in AI at NeurIPS 2026), VAMAE (ICPR 2026) and SharpXR (MIRASOL Workshop, MICCAI 2025)."
         path="/research"
       />
       <Head>
@@ -106,7 +107,7 @@ export default function Research() {
 
       {/* Papers */}
       <section className={`container ${s.section}`} aria-labelledby="papers">
-        <SectionHeader index="01" label="Publications" title="Papers and abstracts" id="papers" />
+        <SectionHeader index="01" label="Publications" title="Papers and abstracts" id="papers" link={{ href: profile.scholar, label: "Citations on Google Scholar" }} />
         <ol className={s.pubList}>
           {publications.map((p) => (
             <li key={p.slug} className={p.figure ? s.pub : `${s.pub} ${s.pubWithoutFigure}`} data-reveal>
@@ -170,6 +171,10 @@ export default function Research() {
       <section className={`container ${s.section}`} aria-labelledby="milestones">
         <SectionHeader index="03" label="Activity" title="Milestones" id="milestones" />
         <Timeline items={researchActivity.map((a) => ({ when: a.date, title: a.title, detail: a.note, links: a.links }))} />
+      </section>
+      <section className={`container ${s.section}`} aria-labelledby="service">
+        <SectionHeader index="04" label="Service" title="Reviewing and mentoring" id="service" />
+        <Timeline items={service} />
       </section>
     </Layout>
   );

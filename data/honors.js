@@ -2,10 +2,18 @@
 export const honors = [
   {
     date: "2026",
+    title: "Fatima Fellowship, Fall 2026",
+    org: "Fatima Institute for Global AI Research",
+    result: "Pre-doctoral Research Fellow",
+    detail: "Selected for a mentored research fellowship. My project: Self-Verifying AI Agents for Cochlear Image Analysis.",
+    link: "https://fatima.institute/",
+  },
+  {
+    date: "2026",
     title: "African Computer Vision Summer School (ACVSS) 2026",
     org: "Google AI Community Center, Accra",
     result: "Full-Grant Recipient",
-    detail: "Selected as 1 of 31 applicants from 312 applicants.",
+    detail: "One of 31 participants selected from 312 applicants.",
     link: "https://www.acvss.ai/",
   },
   {
@@ -98,10 +106,16 @@ export const honors = [
   },
   {
     date: "2022",
+    title: "Meta Global Hackathon",
+    org: "Meta",
+    result: "14th in EMEA · 47th worldwide",
+  },
+  {
+    date: "2022",
     title: "HackLab Edge AI Nigeria Hackathon",
     org: "HackLab Nigeria",
     result: "First Runner-Up · ₦300,000 grant",
-    detail: "PheraCAM project.",
+    detail: "Team Phantoms built PheraCAM at a hackathon with over 800 participants across Nigeria.",
     link: "https://www.myjoyonline.com/hacklab-nigeria-ends-12-scalable-ai-big-data-edge-solutions/",
   },
   {

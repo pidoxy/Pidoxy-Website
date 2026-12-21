@@ -68,6 +68,8 @@ const STATUS_CLASS = {
   published: "status_published",
   accepted: "status_accepted",
   presented: "status_presented",
+  oral: "status_presented",
+  "oral 2.4": "status_presented",
   submitted: "status_submitted",
   "in progress": "status_progress",
   live: "status_live",

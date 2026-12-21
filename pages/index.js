@@ -8,6 +8,7 @@ import { Button, NowPill, SectionHeader, WorkTile, Readout, Stamp, UpdateList, M
 import Icon from "../components/Icon";
 import { profile, hero, proofStrip, spendingTime } from "../data/profile";
 import { selectedWork, recognition, stage } from "../data/home";
+import { press } from "../data/press";
 import { updates } from "../data/updates";
 import { personJsonLd, websiteJsonLd, profilePageJsonLd } from "../data/seo";
 import styles from "../styles/Home.module.css";
@@ -126,6 +127,16 @@ export default function Home() {
         </div>
       </section>
 
+      <section className={`container ${styles.section}`} aria-label="Conference abstract">
+        <UpdateList items={[{
+          date: "ESMRMB 2026",
+          kind: "Poster P449",
+          text: "Building MRI Capacity in Nigeria · Our team assembled a reusable low-field MRI scanner and mapped its magnetic field in Lagos.",
+          href: "/research/building-mri-capacity-in-nigeria",
+        }]} />
+        <Button href="/research#papers" variant="ghost">All papers and abstracts</Button>
+      </section>
+
       {/* ── Recognition ── */}
       <section className={`container ${styles.sectionLg}`} aria-labelledby="rec-title">
         <SectionHeader index="02" label="Recognition" title="Selected, not just awarded." id="rec-title" link={{ href: "/about#honours", label: "All honours" }} />
@@ -179,6 +190,10 @@ export default function Home() {
       <section className={`container ${styles.sectionLg}`} aria-labelledby="recent-title">
         <SectionHeader index="04" label="Recently" title="Recently." id="recent-title" link={{ href: "/research", label: "All news" }} />
         <UpdateList items={updates} />
+      </section>
+      <section className={`container ${styles.sectionLg}`} aria-labelledby="news-title">
+        <SectionHeader index="05" label="Press" title="In the news" id="news-title" link={{ href: "/about#press", label: "Coverage and mentions" }} />
+        <UpdateList items={press.map(({ date, outlet, note, href }) => ({ date, kind: outlet, text: note, href }))} />
       </section>
     </Layout>
   );

@@ -83,7 +83,7 @@ ${aboutProse.join("\n\n")}
 - [Engineering](${site}/engineering): products, production systems and hackathon builds
 - [Talks](${site}/talks): talks, workshops and teaching
 - [Speaker kit](${site}/speaking): bios, headshots and talk abstracts for organisers
-- [CV](${site}/cv): full curriculum vitae with research and engineering résumés
+- [CV](${site}/cv): online curriculum vitae
 
 ## Publications
 

@@ -7,8 +7,8 @@ export const selectedWork = [
     href: "/research/when-retrieval-hurts",
     image: "/images/research/wrh-illustrative.jpg",
     imageAlt: "Illustrative generated chest X-ray report with one finding copied from a retrieved case",
-    status: "Accepted",
-    meta: "Africa @ NeurIPS 2026 · 1st author",
+    status: "Oral 2.4",
+    meta: "Africa in AI at NeurIPS · 1st author · Virtual · Dec 2026",
     desc: "Retrieval is meant to ground a model. We show when it makes chest X-ray reports worse, and why.",
     more: "Read the paper",
   },
@@ -65,7 +65,7 @@ export const selectedWork = [
 ];
 
 export const recognition = [
-  { label: "ACVSS 2026", value: "1 / 31", caption: "selected from 312 applicants, full grant" },
+  { label: "ACVSS 2026", value: "31 / 312", caption: "applicants selected, with a full grant for my place" },
   { label: "GDG Lagos · 2025", value: "₦2M", caption: "winner-takes-all hackathon, as team lead for Amala Atlas" },
   { label: "Hackathons", value: "23", caption: "with prizes at GDG Lagos, MIT Hack-Nation, AFRETEC, HackLab and HackZurich" },
   { label: "Scholarships", value: "3", caption: "NHEF · Jim Ovia Foundation · GTCO Squad Hackademy" },
@@ -79,6 +79,6 @@ export const stage = {
     { role: "Instructor", event: "AI Colony", date: "Jul 2026" },
     { role: "Host", event: "M.A.R.K", date: "May 2026" },
   ],
-  latest: { text: "Latest: “From Senses to Systems” at SysConf 2026, recording available.", href: "https://www.youtube.com/watch?v=vGY4IhW2r04" },
+  latest: { text: "“When Retrieval Hurts” · Oral 2.4 at Africa in AI, NeurIPS 2026", href: "https://neurips.cc/virtual/2026/poster/180540" },
   video: { title: "I spent 2 weeks learning computer vision in Ghana", meta: "Video · ACVSS 2026 · Accra", href: "https://www.youtube.com/watch?v=B3tcyaODznE", image: "/images/talks/acvss-vlog.jpg" },
 };

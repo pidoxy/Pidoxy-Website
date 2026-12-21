@@ -2,8 +2,7 @@
 // Every fact here mirrors the rest of the site (publications, honors,
 // experience). Venue wording is deliberate: SharpXR was published at the
 // MIRASOL *Workshop* at MICCAI 2025 (never "published at MICCAI");
-// retrieval-induced hallucination is *ongoing research* until formally
-// published. Keep it that way.
+// When Retrieval Hurts was an oral presentation at the Africa in AI Workshop.
 
 export const speakerProfile = {
   name: "Emmanuel Idoko",
@@ -34,6 +33,7 @@ export const heroCopy = {
 
 // Compact, text-based credibility strip under the hero.
 export const credibility = [
+  { lead: "NeurIPS 2026", rest: "Africa in AI Workshop · Oral 2.4 · Virtual" },
   { lead: "SharpXR", rest: "Published · MIRASOL Workshop, MICCAI 2025" },
   { lead: "VAMAE", rest: "Presented · ICPR 2026, Lyon" },
   { lead: "ACVSS 2026", rest: "Selected 1 of 31 from 312 · full grant, Accra" },
@@ -55,6 +55,7 @@ export const affiliationGroups = [
   {
     label: "Research & Community",
     items: [
+      "Pre-doctoral Research Fellow, Fatima Institute",
       "Independent ML Researcher, ML Collective",
       "Project Lead, Unilag Data Community (trained 250+ students)",
     ],
@@ -96,23 +97,23 @@ export const bios = [
   {
     label: "Short bio",
     words: "≈60 words",
-    text: "Emmanuel Idoko is a software engineer and AI researcher working across computer vision, multimodal learning, medical AI, agentic systems, and production software engineering. His research includes work published at the MIRASOL Workshop at MICCAI 2025 and accepted at ICPR 2026, while his engineering work spans clinical decision support, retrieval systems, fintech, and intelligent software platforms.",
+    text: "Emmanuel Idoko is a software engineer and AI researcher working across computer vision, multimodal learning, medical AI, agentic systems, and production software engineering. His research includes work published at the MIRASOL Workshop at MICCAI 2025 and presented at ICPR 2026, while his engineering work spans clinical decision support, retrieval systems, fintech, and intelligent software platforms.",
   },
   {
     label: "Standard speaker bio",
     words: "≈130 words",
-    text: "Emmanuel Idoko is a software engineer, AI researcher, and technical speaker whose work spans computer vision, multimodal learning, medical AI, agentic systems, and production software engineering.\n\nHis research includes SharpXR, a structure-aware approach to pediatric chest X-ray denoising published at the MIRASOL Workshop at MICCAI 2025; VAMAE, vessel-aware masked autoencoders for OCT angiography accepted at ICPR 2026; and ongoing work investigating how retrieval can introduce hallucination into medical vision-language systems.\n\nAlongside his research, Emmanuel builds applied AI systems. He founded AidCare, a clinical decision-support platform combining retrieval, multimodal document ingestion, and AI-assisted reasoning, and works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHe regularly teaches, presents research, moderates technical discussions, and speaks with engineering and student communities about AI, computer vision, software systems, research, and building technology that survives beyond the demo.",
+    text: "Emmanuel Idoko is a software engineer, AI researcher, and technical speaker whose work spans computer vision, multimodal learning, medical AI, agentic systems, and production software engineering.\n\nHis research includes SharpXR, a structure-aware approach to pediatric chest X-ray denoising published at the MIRASOL Workshop at MICCAI 2025; VAMAE, vessel-aware masked autoencoders for OCT angiography presented at ICPR 2026; and When Retrieval Hurts, an oral presentation at the Africa in AI Workshop at NeurIPS 2026.\n\nAlongside his research, Emmanuel builds applied AI systems. He founded AidCare, a clinical decision-support platform combining retrieval, multimodal document ingestion, and AI-assisted reasoning, and works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHe regularly teaches, presents research, moderates technical discussions, and speaks with engineering and student communities about AI, computer vision, software systems, research, and building technology that survives beyond the demo.",
   },
   {
     label: "Extended bio",
     words: "≈240 words",
-    text: "Emmanuel Idoko is a software engineer, AI researcher, builder, and technical speaker interested in a central question: how do we build intelligent systems that remain useful, reliable, and grounded when they encounter the complexity of the real world? His work spans computer vision, multimodal learning, medical artificial intelligence, retrieval-augmented systems, agentic AI, and production software engineering.\n\nAs a researcher, Emmanuel has contributed to work in medical imaging and representation learning. He co-authored SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays, published at the MIRASOL Workshop at MICCAI 2025, exploring how image enhancement can preserve clinically meaningful structure rather than optimizing perceptual quality alone. He also contributed to VAMAE: Vessel-Aware Masked Autoencoders for OCT Angiography, accepted at ICPR 2026, and is leading ongoing research investigating retrieval-induced hallucination in medical vision-language models. In 2026, he was selected as one of 31 participants from 312 applicants for the African Computer Vision Summer School at the Google AI Community Center in Accra.\n\nHis engineering work is similarly interdisciplinary. Emmanuel founded AidCare, a clinical decision-support platform for healthcare environments where specialist knowledge may be limited, and works as a software engineer at HabariPay, GTCO's fintech subsidiary, having previously built AI and data systems in banking, cloud engineering, and information retrieval.\n\nBeyond research and product development, Emmanuel teaches AI and machine-learning concepts, presents research, facilitates paper-reading sessions, moderates technical conversations, and works with student and developer communities. His talks sit at the intersection of research insight and engineering reality: not just how a model works, but why it fails, how it is evaluated, and what happens when it meets production constraints.",
+    text: "Emmanuel Idoko is a software engineer, AI researcher, builder, and technical speaker interested in a central question: how do we build intelligent systems that remain useful, reliable, and grounded when they encounter the complexity of the real world? His work spans computer vision, multimodal learning, medical artificial intelligence, retrieval-augmented systems, agentic AI, and production software engineering.\n\nAs a researcher, Emmanuel has contributed to work in medical imaging and representation learning. He co-authored SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays, published at the MIRASOL Workshop at MICCAI 2025, exploring how image enhancement can preserve clinically meaningful structure rather than optimizing perceptual quality alone. He also contributed to VAMAE: Vessel-Aware Masked Autoencoders for OCT Angiography, presented at ICPR 2026, and presented his first-author paper When Retrieval Hurts at the Africa in AI Workshop at NeurIPS 2026. In 2026, he was selected as one of 31 participants from 312 applicants for the African Computer Vision Summer School at the Google AI Community Center in Accra.\n\nHis engineering work is similarly interdisciplinary. Emmanuel founded AidCare, a clinical decision-support platform for healthcare environments where specialist knowledge may be limited, and works as a software engineer at HabariPay, GTCO's fintech subsidiary, having previously built AI and data systems in banking, cloud engineering, and information retrieval.\n\nBeyond research and product development, Emmanuel teaches AI and machine-learning concepts, presents research, facilitates paper-reading sessions, moderates technical conversations, and works with student and developer communities. His talks sit at the intersection of research insight and engineering reality: not just how a model works, but why it fails, how it is evaluated, and what happens when it meets production constraints.",
   },
   {
     label: "Research / academic bio",
     words: "≈110 words",
     context: "Research conferences, universities, labs, seminars",
-    text: "Emmanuel Idoko is an AI and computer-vision researcher completing a B.Sc. in Computer Science at the University of Lagos. His interests include medical imaging, multimodal learning, self-supervised representation learning, vision-language models, and reliable clinical AI.\n\nHe is a co-author of SharpXR, published at the MIRASOL Workshop at MICCAI 2025, and VAMAE, accepted at ICPR 2026. His ongoing research investigates retrieval-induced hallucination and grounding failures in medical vision-language systems.\n\nHe was selected for the African Computer Vision Summer School 2026, where he presented his work and participated in advanced computer-vision research. Alongside research, he works as a software engineer and builds applied AI systems, giving him a particular interest in connecting experimental research with deployment and real-world evaluation.",
+    text: "Emmanuel Idoko is a pre-doctoral research fellow at the Fatima Institute studying cochlear image analysis. He is completing a B.Sc. in Computer Science at the University of Lagos. His interests include medical imaging, multimodal learning, self-supervised representation learning, vision-language models, and reliable clinical AI.\n\nHe is a co-author of SharpXR, published at the MIRASOL Workshop at MICCAI 2025, and VAMAE, presented at ICPR 2026. His first-author paper When Retrieval Hurts, presented at the Africa in AI Workshop at NeurIPS 2026, investigates retrieval-induced hallucination and grounding failures in medical vision-language systems.\n\nHe was selected for the African Computer Vision Summer School 2026, where he presented his work and participated in advanced computer-vision research. Alongside research, he works as a software engineer and builds applied AI systems, giving him a particular interest in connecting experimental research with deployment and real-world evaluation.",
   },
   {
     label: "Developer / engineering bio",
@@ -133,7 +134,7 @@ export const mcIntros = [
   {
     label: "Standard MC introduction",
     words: "≈85 words",
-    text: "Our next speaker is Emmanuel Idoko, a software engineer and AI researcher working across computer vision, multimodal AI, medical intelligence, and production software systems.\n\nHis research includes work published at the MICCAI 2025 MIRASOL Workshop and accepted at ICPR 2026, and he is the founder of AidCare, a clinical AI platform. He also works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHis work combines research with building real systems, and today he'll be sharing some of the lessons from that intersection. Please welcome Emmanuel Idoko.",
+    text: "Our next speaker is Emmanuel Idoko, a software engineer and AI researcher working across computer vision, multimodal AI, medical intelligence, and production software systems.\n\nHis research includes work published at the MICCAI 2025 MIRASOL Workshop and presented at ICPR 2026, and he is the founder of AidCare, a clinical AI platform. He also works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHis work combines research with building real systems, and today he'll be sharing some of the lessons from that intersection. Please welcome Emmanuel Idoko.",
   },
   {
     label: "15-second MC introduction",
@@ -254,7 +255,7 @@ export const speakerTalks = [
     title: "When Retrieval Makes AI Worse",
     hook: "How retrieval-augmented systems fail, why semantic similarity is not the same thing as relevance, and what our experiments with medical vision-language models reveal about designing safer RAG systems.",
     abstract:
-      "Retrieval-augmented generation is supposed to ground models in evidence. In medical vision-language models it can do the opposite. This talk walks through ongoing research on retrieval-induced hallucination in chest X-ray reporting: 95% of retrieval-augmented reports copied text verbatim from another patient's report (0% without retrieval), and the cause traced to embedding similarity tracking anatomy rather than disease. Retrieval doubled clinical accuracy when the retrieved case was relevant (CheXbert F1 0.201 → 0.402) and collapsed it to 0.043 when it wasn't. We cover the full pipeline (BioMedCLIP retrieval, LLaVA-1.5-7B generation, CheXbert evaluation), plus the patient-level leakage and coincidental-overlap controls that rule out chance, and what this means for anyone deploying RAG in a high-stakes domain.",
+      "Retrieval-augmented generation is supposed to ground models in evidence. In medical vision-language models it can do the opposite. This talk builds on our Africa in AI oral presentation at NeurIPS 2026 on retrieval-induced hallucination in chest X-ray reporting: 95% of retrieval-augmented reports copied text verbatim from another patient's report (0% without retrieval), and the cause traced to embedding similarity tracking anatomy rather than disease. Retrieval doubled clinical accuracy when the retrieved case was relevant (CheXbert F1 0.201 → 0.402) and collapsed it to 0.043 when it wasn't. We cover the full pipeline (BioMedCLIP retrieval, LLaVA-1.5-7B generation, CheXbert evaluation), plus the patient-level leakage and coincidental-overlap controls that rule out chance, and what this means for anyone deploying RAG in a high-stakes domain.",
     audience: "ML engineers, AI researchers, teams shipping RAG in high-stakes domains",
     level: "Intermediate → Advanced",
     formats: "Conference talk · Research presentation",

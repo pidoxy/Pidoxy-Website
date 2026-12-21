@@ -26,7 +26,7 @@ export const caseStudies = {
       { label: "Clinical modes", value: "2", caption: "CHW triage and clinical support" },
       { label: "Languages", value: "5", caption: "English, Hausa, Yoruba, Igbo, Pidgin" },
       { label: "Workflow", value: "NSO", caption: "grounded workflow (as described on the AidCare site)" },
-      { label: "Diagnosis claims", value: "0", caption: "decision support, not diagnosis" },
+      { label: "Clinical protocols", value: "500+", caption: "Nigerian protocols indexed for retrieval" },
     ],
     sections: [
       { id: "problem", label: "The problem", body: ["Frontline care in Nigeria runs on community health workers and primary health centres, where specialist knowledge is scarce and infrastructure is unreliable. Patients also need to know how urgent a symptom is before they know where to go."] },

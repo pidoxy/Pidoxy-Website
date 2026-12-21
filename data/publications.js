@@ -4,9 +4,9 @@ export const publications = [
   {
     title: "When Retrieval Hurts: Measuring and Explaining Retrieval-Induced Hallucination in Chest X-ray Report Generation",
     authors: "E. Idoko, A. Olabisi, S. Oni, A. Josiah",
-    venue: "Africa at NeurIPS 2026",
+    venue: "Africa in AI Workshop at NeurIPS 2026 · Oral 2.4 · Presented virtually, Dec 2026",
     year: "2026",
-    status: "Accepted",
+    status: "Oral",
     featured: false,
     slug: "when-retrieval-hurts",
     overview: [
@@ -28,6 +28,7 @@ export const publications = [
     method: ["BioMedCLIP retrieval", "LLaVA-1.5-7B generation", "CheXbert evaluation"],
     note: "First-author work measuring and explaining how retrieved evidence can introduce unsupported findings into chest X-ray report generation. Preprint available on arXiv.",
     links: {
+      neurips: "https://neurips.cc/virtual/2026/poster/180540",
       arxiv: "https://arxiv.org/abs/2609.31733",
       pdf: "https://arxiv.org/pdf/2609.31733",
     },
@@ -118,6 +119,16 @@ export const publications = [
 // additional publication records.
 export const researchActivity = [
   {
+    date: "Dec 2026",
+    title: "When Retrieval Hurts · Africa in AI at NeurIPS 2026",
+    note: "As first author, I presented our findings virtually in session Oral 2.4.",
+    links: [
+      { label: "NeurIPS", href: "https://neurips.cc/virtual/2026/poster/180540" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2609.31733" },
+      { label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFIRu" },
+    ],
+  },
+  {
     date: "Nov 2026",
     title: "IMAGINE 2026 Certificate of Attendance",
     note: "CAMERA issued the certificate on 3 November 2026, recognising my participation in the Analysis group of the Imaging Without Borders Summer School in Lagos.",
@@ -125,21 +136,6 @@ export const researchActivity = [
       { label: "Certificate of Attendance (PDF)", href: "/documents/imagine-2026-certificate-of-attendance.pdf" },
       { label: "Lagos Build Lab", href: "/moments#imagine-2026" },
     ],
-  },
-  {
-    date: "Oct 2026",
-    title: "When Retrieval Hurts accepted at Africa at NeurIPS 2026",
-    note: "Our paper on retrieval-induced hallucination in chest X-ray report generation was accepted at Africa at NeurIPS 2026.",
-    links: [
-      { label: "arXiv", href: "https://arxiv.org/abs/2609.31733" },
-      { label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFIRu" },
-    ],
-  },
-  {
-    date: "2026",
-    title: "Invited reviewer - MIRASOL Workshop, MICCAI 2026",
-    note: "Invited to review paper submissions for the MIRASOL Workshop at MICCAI 2026, contributing peer-review expertise in medical imaging and AI.",
-    links: [],
   },
   {
     date: "Aug 2026",
