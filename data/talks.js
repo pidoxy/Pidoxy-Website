@@ -167,4 +167,14 @@ export const talks = [
       },
     ],
   },
+  {
+    title: "Digital Generation: Design Thinking and AI for Secondary School Girls",
+    event: "OWSD UNILAG Branch · International Day of the Girl Child 2025",
+    role: "Facilitator",
+    date: "Aug 2025",
+    description:
+      "Taught design thinking and what AI makes possible to girls aged 13 to 16, using a comic booklet I made to walk through the process. They then built their own apps in MIT App Inventor for a judged competition.",
+    tags: ["Outreach", "Design thinking", "Teaching"],
+    links: [{ label: "Write-up", href: "/moments#ai-tools-secondary-school-girls" }],
+  },
 ];

@@ -187,6 +187,11 @@ export const projects = [
         type: "video",
       },
       {
+        label: "Devpost",
+        href: "https://devpost.com/software/amala-atlas-runqs9",
+        external: true,
+      },
+      {
         label: "Buildathon Demo",
         href: "https://www.youtube.com/watch?v=rnla6FqpDug",
         external: true,

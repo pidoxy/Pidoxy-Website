@@ -210,7 +210,7 @@ const cv = {
 
   awards: [
     "Fatima Fellowship, Fall 2026 · Pre-doctoral Research Fellow (Fatima Institute for Global AI Research)",
-    "Amala Hackathon 2025 · Winner, ₦2,000,000 (Team PRL lead)",
+    "Amala Hackathon 2025 (GDG Lagos) · Winner, ₦2,000,000 · team lead, Amala Atlas · 105 participants",
     "ACVSS 2026 · Full grant · One of 31 participants selected from 312 applicants",
     "HackZurich 2021 · Hybrid Team Award (Coffee_Break)",
     "Virtue Foundation Platform · 2nd, MIT Hack-Nation × Databricks 2026",
@@ -221,7 +221,7 @@ const cv = {
     "HackOR 2021 · Finalist (Foodify)",
     "Nigerian Higher Education Foundation (NHEF) Scholar",
     "Jim Ovia Foundation Scholar",
-    "PICFI Scholar",
+    "PICFI Scholar (2025)",
     "Squad Hackademy Scholar",
     "AWS AI & ML Scholarship Recipient",
     "Deputy Trainings & Competitions Lead · GDSC UNILAG",

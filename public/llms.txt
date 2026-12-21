@@ -57,8 +57,9 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 - MIT Hack-Nation × Databricks Challenge: 2nd Place (2026)
 - Pan-African Assistive Technology Workshop (AFRETEC): 3rd Place · ₦1,000,000 (2026)
 - AFRETEC UNILAG Inclusion Team Innovation Challenge: Mentor & builder · AccessLearn, 2nd Place (2026)
-- GDG Lagos Amala Agentic Hackathon: Winner · ₦2,000,000 (2025)
+- The Amala Hackathon: Winner · ₦2,000,000 (2025)
 - Jim Ovia Foundation Scholar: Scholar (2025–2027)
+- PICFI Scholar: Scholar (2025)
 - GTCO Squad Hackademy Undergraduate Scholar: Scholar (2024–2027)
 - Take On Squad Hackathon: 5th Place (2024)
 - Wolfstation Data Structures and Algorithms Program: Top 3 Student (2024)
@@ -81,6 +82,7 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 - M.A.R.K Internship Initiative, CISA UNILAG × NACOS UNILAG (May 2026), Host & Moderator
 - Introduction to AI in Business, Consulting Club of Lagos · AI/ML Track (Apr 2026), Head of the AI/ML Track
 - Attention Is All You Need: Paper Walkthrough, Student Researchers Session (30 Jan 2026), Speaker
+- Digital Generation: Design Thinking and AI for Secondary School Girls, OWSD UNILAG Branch · International Day of the Girl Child 2025 (Aug 2025), Facilitator
 
 ## Contact and profiles
 

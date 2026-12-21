@@ -47,7 +47,7 @@ export const selectedWork = [
     href: "https://www.youtube.com/watch?v=eUpADlc2aVk",
     image: "/images/work/amala-atlas.jpg",
     imageAlt: "Amala Atlas: discover and verify authentic Amala spots",
-    meta: "Winner · GDG Lagos ₦2M",
+    meta: "Amala Hackathon winner · GDG Lagos · ₦2M",
     desc: "A crowdsourced map of authentic Amala spots, kept fresh by an agent that reads food blogs daily.",
     more: "Watch the demo",
     video: true,
@@ -66,9 +66,9 @@ export const selectedWork = [
 
 export const recognition = [
   { label: "ACVSS 2026", value: "31 / 312", caption: "applicants selected, with a full grant for my place" },
-  { label: "GDG Lagos · 2025", value: "₦2M", caption: "winner-takes-all hackathon, as team lead for Amala Atlas" },
+  { label: "GDG Lagos · 2025", value: "₦2M", caption: "Amala Hackathon winner, as team lead for Amala Atlas" },
   { label: "Hackathons", value: "23", caption: "with prizes at GDG Lagos, MIT Hack-Nation, AFRETEC, HackLab and HackZurich" },
-  { label: "Scholarships", value: "3", caption: "NHEF · Jim Ovia Foundation · GTCO Squad Hackademy" },
+  { label: "Scholarships", value: "4", caption: "NHEF · Jim Ovia Foundation · PICFI · GTCO Squad Hackademy" },
 ];
 
 export const stage = {

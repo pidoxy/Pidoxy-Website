@@ -8,6 +8,13 @@ export const press = [
     href: "https://unilag.edu.ng/driving-inclusion-through-innovation-unilag-hosts-pan-african-assistive-technology-workshop/",
   },
   {
+    outlet: "Punch",
+    title: "UNILAG-AFRETEC, Theseabilities Foundation reward assistive tech innovators",
+    note: "National coverage of the assistive technology awards, naming Amebo among the winning projects.",
+    date: "Apr 2026",
+    href: "https://punchng.com/unilag-afretec-theseabilities-foundation-reward-assistive-tech-innovators/",
+  },
+  {
     outlet: "University of Lagos",
     title: "Team Pharmacode Clinches First Place at the AFRETEC-UNILAG Innovation-in-Health Challenge 2025",
     note: "Lists AidCare among the teams in the 2025 health innovation final.",
