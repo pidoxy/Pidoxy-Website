@@ -129,9 +129,7 @@ export default function About() {
         </div>
         {mentions.length ? (
           <div className={a.mentions}>
-            <p className="mono" style={{ color: "var(--secondary)", margin: 0 }}>
-              Mentions
-            </p>
+            <h3 className={s.cardTitle} id="mentions">What others say</h3>
             {mentions.map((m) => (
               <a key={m.href} href={m.href} target="_blank" rel="noopener noreferrer">
                 {m.label} <span style={{ color: "var(--secondary)" }}>· {m.source}</span>

@@ -32,6 +32,8 @@ function citation(pub) {
   const authors = pub.authors
     .split(", ")
     .map((a) => {
+      const initialedName = a.match(/^((?:\p{L}\.\s+)+)(.+)$/u);
+      if (initialedName) return `${initialedName[2]}, ${initialedName[1].trim()}`;
       const parts = a.split(" ");
       const last = parts.pop();
       return `${last}, ${parts.join(" ")}`;
@@ -67,7 +69,7 @@ export default function Paper({ pub, prev, next }) {
     ...LINK_ORDER.filter((k) => pub.links[k] && k !== "announcement").map((k) => ({ label: LINK_LABELS[k], href: pub.links[k] })),
     ...(pub.extraLinks || []),
   ];
-  const illustrative = /illustrative/i.test(pub.figure.note);
+  const illustrative = pub.figure && /illustrative/i.test(pub.figure.note);
   const short = pub.title.split(":")[0];
 
   return (
@@ -119,9 +121,11 @@ export default function Paper({ pub, prev, next }) {
         </div>
       </header>
 
-      <div className="container" style={{ paddingTop: "clamp(24px, 4vw, 48px)" }}>
-        <Figure src={pub.figure.src} alt={pub.figure.alt} note={illustrative ? `${pub.figure.note}. Replace with Figure 1 from the paper.` : pub.figure.note} ratio="16 / 8" contain={illustrative} sizes="(max-width: 1400px) 100vw, 1312px" priority />
-      </div>
+      {pub.figure ? (
+        <div className="container" style={{ paddingTop: "clamp(24px, 4vw, 48px)" }}>
+          <Figure src={pub.figure.src} alt={pub.figure.alt} note={illustrative ? `${pub.figure.note}. Replace with Figure 1 from the paper.` : pub.figure.note} ratio="16 / 8" contain={illustrative} sizes="(max-width: 1400px) 100vw, 1312px" priority />
+        </div>
+      ) : null}
 
       <div className={`container ${s.articleWrap}`}>
         <Toc items={toc} />

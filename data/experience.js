@@ -1,5 +1,28 @@
 // Experience timeline (About page).
+export const fellowship = {
+  role: "Pre-doctoral Research Fellow",
+  org: "Fatima Institute for Global AI Research",
+  period: "Dec 2026 – Present",
+  detail: "Fall 2026 Fatima Fellowship. My project, Self-Verifying AI Agents for Cochlear Image Analysis, studies how AI agents can check their own analysis of cochlear images.",
+  links: [{ label: "Fatima Fellowship", href: "https://fatima.institute/" }],
+};
+
+export const service = [
+  {
+    when: "Jul 2026",
+    title: "Peer reviewer · MIRASOL Workshop at MICCAI",
+    detail: "Completed three peer reviews for the 2026 workshop on medical image computing in resource-constrained settings.",
+  },
+  {
+    when: "Apr 2026",
+    title: "Mentor and developer · AccessLearn",
+    detail: "Mentored a student team and helped build multilingual reading and translation tools. AccessLearn took second place in the AFRETEC UNILAG Inclusion Challenge.",
+    links: [{ label: "Project recap", href: "https://x.com/pidoxy_/status/2051314798114050379" }],
+  },
+];
+
 export const experience = [
+  fellowship,
   {
     role: "Instructor, AI for Software Engineering",
     org: "The AI Colony Academy",
@@ -27,8 +50,9 @@ export const experience = [
     role: "Software Engineer",
     org: "HabariPay – GTCO",
     period: "Sep 2024 – Present",
+    links: [{ label: "GTCO Summer Program Portal", href: "/engineering/gtco-summer-portal" }],
     detail:
-      "Full-stack engineering on enterprise events software at the fintech subsidiary of Guaranty Trust, including AI-powered product features.",
+      "Full-stack engineering on enterprise events software at the fintech subsidiary of Guaranty Trust, including AI-powered product features. Built the backend and integrated the frontend for GTCO's Summer Program Portal, with continued feature development and maintenance during the program.",
   },
   {
     role: "Independent ML Researcher",

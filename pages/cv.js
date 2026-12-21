@@ -1,8 +1,7 @@
-import { useState } from "react";
 import Layout from "../components/Layout";
 import Meta from "../components/Meta";
-import { Button } from "../components/ui";
 import { Authors } from "../components/inner";
+import { fellowship, service } from "../data/experience";
 import { publications } from "../data/publications";
 import { LINK_LABELS, LINK_ORDER } from "../lib/pubLinks";
 import styles from "../styles/CV.module.css";
@@ -32,6 +31,7 @@ const cv = {
   ],
 
   experience: [
+    { ...fellowship, type: "Fall 2026 cohort", bullets: [fellowship.detail] },
     {
       role: "Instructor, AI for Software Engineering",
       org: "The AI Colony Academy",
@@ -60,7 +60,7 @@ const cv = {
       period: "May 2025 – Present",
       type: "Founding",
       bullets: [
-        "Architecting a clinical AI decision-support platform for Nigerian frontline care.",
+        "Built retrieval over 500+ Nigerian clinical protocols for a frontline decision-support platform.",
         "Built public triage, language-aware guidance, and offline-friendly safety flows for care settings with limited specialist access.",
         "Shaping clinician workspace foundations with patient and consultation workflows, access control, and auditability.",
       ],
@@ -84,7 +84,7 @@ const cv = {
       bullets: [
         "Research in medical imaging and computer vision: Few-Shot Sampling.",
         "Weekly paper analysis, hypothesis formulation, and experimental protocol design.",
-        "Co-authored SharpXR (MIRASOL Workshop, MICCAI 2025) and VAMAE (ICPR 2026); first author on When Retrieval Hurts (Africa at NeurIPS 2026).",
+        "Co-authored SharpXR (MIRASOL Workshop, MICCAI 2025) and VAMAE (ICPR 2026); first author on When Retrieval Hurts (Africa in AI at NeurIPS 2026).",
       ],
     },
     {
@@ -114,6 +114,7 @@ const cv = {
       period: "May 2024 – Aug 2024",
       type: "Apprenticeship · Remote",
       bullets: [
+        "Named one of the top three students in the Data Structures and Algorithms programme.",
         "Engineered a contact-lookup system with an array-implemented trie: 20% faster with 98.73% space optimization versus baseline implementations.",
         "Hosted and facilitated problem-solving sessions and competitive-programming hackathons.",
         "Advanced data-structure and algorithm patterns, solving complex challenges in Python.",
@@ -163,7 +164,7 @@ const cv = {
     },
   ],
 
-  // The three papers come from data/publications.js so statuses never drift;
+  // The publications come from data/publications.js so statuses never drift;
   // these are the extra CV-only entries.
   extraPublications: [
     {
@@ -208,15 +209,17 @@ const cv = {
   },
 
   awards: [
+    "Fatima Fellowship, Fall 2026 · Pre-doctoral Research Fellow (Fatima Institute for Global AI Research)",
     "Amala Hackathon 2025 · Winner, ₦2,000,000 (Team PRL lead)",
-    "ACVSS 2026 · Accepted with Full Grant (1 of 31 from 312)",
+    "ACVSS 2026 · Full grant · One of 31 participants selected from 312 applicants",
     "HackZurich 2021 · Hybrid Team Award (Coffee_Break)",
     "Virtue Foundation Platform · 2nd, MIT Hack-Nation × Databricks 2026",
     "Amebo · 3rd of 9, Pan-African Assistive Technology Workshop (AFRETEC) 2026, ₦1,000,000",
     "Meta Global Hackathon 2022 · 14th in EMEA, 47th globally",
     "AccessLearn · 2nd, AFRETEC UNILAG Inclusion Team Innovation Challenge 2026 (mentor & builder)",
-    "HackLab Nigeria 2022 · 1st Runner-Up (PheraCAM)",
+    "HackLab Nigeria 2022 · PheraCAM, first runner-up · ₦300,000 team grant · 800+ participants",
     "HackOR 2021 · Finalist (Foodify)",
+    "Nigerian Higher Education Foundation (NHEF) Scholar",
     "Jim Ovia Foundation Scholar",
     "PICFI Scholar",
     "Squad Hackademy Scholar",
@@ -240,11 +243,6 @@ const PAPERS = [
   ...cv.extraPublications,
 ];
 
-const VERSIONS = {
-  research: { label: "Research", href: "/resume_research.pdf" },
-  swe: { label: "Software engineering", href: "/resume_swe.pdf" },
-};
-
 function Section({ title, children }) {
   return (
     <section className={styles.section}>
@@ -264,39 +262,19 @@ function Row({ when, children }) {
 }
 
 export default function CV() {
-  const [version, setVersion] = useState("research");
   return (
     <Layout>
       <Meta
         title="CV"
-        description="Curriculum Vitae of Emmanuel Idoko: software engineer, AI researcher and founder: experience, publications, skills, awards and certifications, with research and engineering résumé downloads."
+        description="Emmanuel Idoko’s curriculum vitae includes his research, engineering experience, publications, mentoring and awards."
         path="/cv"
       />
-
-      <div className={`container ${styles.toolbar}`}>
-        <div className={styles.toolbarText}>
-          <p className="eyebrow">CV</p>
-          <h1 className={styles.toolbarTitle}>Two versions, one record.</h1>
-        </div>
-        <div className={styles.toolbarActions}>
-          <div className={styles.segmented} role="radiogroup" aria-label="Résumé version">
-            {Object.entries(VERSIONS).map(([key, v]) => (
-              <button key={key} type="button" role="radio" aria-checked={version === key} onClick={() => setVersion(key)} data-track="resume_version" data-track-version={key}>
-                {v.label}
-              </button>
-            ))}
-          </div>
-          <Button href={VERSIONS[version].href} icon="arrow-down" target="_blank" rel="noopener noreferrer">
-            Download PDF
-          </Button>
-        </div>
-      </div>
 
       <div className="container">
         <article className={styles.sheet}>
           <header className={styles.head}>
             <div>
-              <p className={styles.name}>{cv.name}</p>
+              <h1 className={styles.name}>{cv.name}</h1>
               <p className={styles.role}>{cv.title}</p>
             </div>
             <div className={`mono ${styles.contact}`}>
@@ -361,6 +339,15 @@ export default function CV() {
                     ))}
                   </p>
                 ) : null}
+              </Row>
+            ))}
+          </Section>
+
+          <Section title="Reviewing & mentoring">
+            {service.map((item) => (
+              <Row key={item.title} when={item.when}>
+                <p className={styles.title}>{item.title}</p>
+                <p className={styles.detail}>{item.detail}</p>
               </Row>
             ))}
           </Section>

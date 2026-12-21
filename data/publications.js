@@ -4,9 +4,9 @@ export const publications = [
   {
     title: "When Retrieval Hurts: Measuring and Explaining Retrieval-Induced Hallucination in Chest X-ray Report Generation",
     authors: "E. Idoko, A. Olabisi, S. Oni, A. Josiah",
-    venue: "Africa at NeurIPS 2026",
+    venue: "Africa in AI Workshop at NeurIPS 2026 · Oral 2.4 · Presented virtually, Dec 2026",
     year: "2026",
-    status: "Accepted",
+    status: "Oral",
     featured: false,
     slug: "when-retrieval-hurts",
     overview: [
@@ -28,6 +28,7 @@ export const publications = [
     method: ["BioMedCLIP retrieval", "LLaVA-1.5-7B generation", "CheXbert evaluation"],
     note: "First-author work measuring and explaining how retrieved evidence can introduce unsupported findings into chest X-ray report generation. Preprint available on arXiv.",
     links: {
+      neurips: "https://neurips.cc/virtual/2026/poster/180540",
       arxiv: "https://arxiv.org/abs/2609.31733",
       pdf: "https://arxiv.org/pdf/2609.31733",
     },
@@ -55,6 +56,33 @@ export const publications = [
       pdf: "https://arxiv.org/pdf/2604.06583",
       certificate: "/documents/icpr-2026-vamae-poster-presentation-certificate.pdf",
     },
+  },
+  {
+    title: "Building MRI Capacity in Nigeria: Preliminary Report of the First Onsite Assembly of a Reusable, Low-Field MRI Scanner and Robotic Field-Mapping System in Nigeria",
+    authors: "N. Abdulsalam, J. Emiaka, I. Fadairo, E. Idoko, O. Bolaji, K. Okonkwo, I. Akinleye, M. Ogunlola, S. Adeniyi, J. Mifatu, H. Albert Plante, T. Olusuyi",
+    venue: "ESMRMB 2026, Girona · Poster P449",
+    year: "2026",
+    status: "Conference abstract",
+    featured: false,
+    slug: "building-mri-capacity-in-nigeria",
+    position: "4th author",
+    plain: "The Lagos IMAGINE team assembled a reusable low-field MRI training system and used a three-axis robot to map its magnetic field.",
+    overview: [
+      "I participated in the Analysis group at the Lagos site of CAMERA’s Imaging Without Borders (IMAGINE) Summer School and co-authored the team’s preliminary report, listed as poster P449 in the official ESMRMB 2026 programme.",
+      "During the August Build Lab, our team repeatedly assembled the ERNIE educational scanner and its field-mapping robot. A Python-controlled scan paired gaussmeter readings with spatial coordinates for field analysis and 3D visualisation.",
+      "The preliminary report describes how the Lagos team characterised a reusable system for MRI engineering education. The team identified coil fabrication and magnetic field shimming as next steps toward phantom imaging.",
+    ],
+    findings: [
+      { label: "Field measurements", value: "525", caption: "sampled across a 40 mm diameter spherical volume" },
+      { label: "Mean magnetic field", value: "48.027 mT", caption: "measured after reassembly" },
+      { label: "RMS inhomogeneity", value: "5,441 ppm", caption: "reported for the best-performing scan" },
+    ],
+    method: ["Assemble ERNIE magnet", "Map the field with a three-axis robot", "Analyse field strength and uniformity"],
+    links: {
+      doi: "https://doi.org/10.5281/zenodo.24597475",
+      programme: "https://api.mycongressonline.net/api-Congress-agenda.html?key=ab10c6a3e4ba4db1629057c3d8dca3e66653b897&lang=en&record=9eeac4ff-6410-8fee-6cf2-692da00b85e5#:~:text=P449%20Building%20MRI%20Capacity",
+    },
+    extraLinks: [{ label: "Lagos Build Lab", href: "/moments#imagine-2026" }],
   },
   {
     title: "SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays",
@@ -91,19 +119,23 @@ export const publications = [
 // additional publication records.
 export const researchActivity = [
   {
-    date: "Oct 2026",
-    title: "When Retrieval Hurts accepted at Africa at NeurIPS 2026",
-    note: "Our paper on retrieval-induced hallucination in chest X-ray report generation was accepted at Africa at NeurIPS 2026.",
+    date: "Dec 2026",
+    title: "When Retrieval Hurts · Africa in AI at NeurIPS 2026",
+    note: "As first author, I presented our findings virtually in session Oral 2.4.",
     links: [
+      { label: "NeurIPS", href: "https://neurips.cc/virtual/2026/poster/180540" },
       { label: "arXiv", href: "https://arxiv.org/abs/2609.31733" },
       { label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFIRu" },
     ],
   },
   {
-    date: "2026",
-    title: "Invited reviewer - MIRASOL Workshop, MICCAI 2026",
-    note: "Invited to review paper submissions for the MIRASOL Workshop at MICCAI 2026, contributing peer-review expertise in medical imaging and AI.",
-    links: [],
+    date: "Nov 2026",
+    title: "IMAGINE 2026 Certificate of Attendance",
+    note: "CAMERA issued the certificate on 3 November 2026, recognising my participation in the Analysis group of the Imaging Without Borders Summer School in Lagos.",
+    links: [
+      { label: "Certificate of Attendance (PDF)", href: "/documents/imagine-2026-certificate-of-attendance.pdf" },
+      { label: "Lagos Build Lab", href: "/moments#imagine-2026" },
+    ],
   },
   {
     date: "Aug 2026",
@@ -116,12 +148,12 @@ export const researchActivity = [
   },
   {
     date: "Aug 2026",
-    title: "IMAGINE 2026 - Imaging Without Borders MRI Build Lab",
-    note: "Completed CAMERA MRI Africa and MAI Lab's IMAGINE training as part of the Lagos cohort. The cohort's onsite Build Lab assembled a low-field MRI scanner and a robotic field-mapping system in Nigeria, leading to a preliminary report accepted for poster presentation at ESMRMB Congress 2026.",
+    title: "IMAGINE 2026 · Lagos MRI Build Lab",
+    note: "Joined the Analysis group at the Medical Artificial Intelligence Lab for CAMERA’s hands-on training in low-field MRI. The Lagos team assembled the ERNIE educational scanner and characterised its magnetic field with a robotic mapping system.",
     links: [
       {
-        label: "LinkedIn post",
-        href: "https://www.linkedin.com/feed/update/urn:li:activity:7507753718310793216/",
+        label: "ESMRMB poster P449",
+        href: "/research/building-mri-capacity-in-nigeria",
       },
     ],
   },

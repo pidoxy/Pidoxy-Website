@@ -24,14 +24,17 @@ export const moments = [
   {
     slug: "imagine-2026",
     title: "IMAGINE 2026 - Imaging Without Borders MRI Build Lab",
-    date: "Aug 2026",
-    role: "Participant · On-site Build Lab",
+    date: "Jun–Aug 2026",
+    role: "Analysis group · MAI Lab, Lagos",
     writeup: [
-      "I completed IMAGINE (Imaging Without Borders), a CAMERA MRI Africa and Medical Artificial Intelligence Laboratory (MAI Lab) training initiative focused on making diagnostic imaging more accessible through low-cost, open-source MRI technology.",
-      "After six weeks of online training in MRI principles, hardware, pulse programming, signal processing, image reconstruction, and quality control, I joined the Lagos cohort's onsite Build Lab. Together, we assembled a low-field MRI scanner and a 3D linear-actuator robot for mapping the magnetic field within its imaging volume.",
-      "The Lagos cohort's preliminary report, Building MRI Capacity in Nigeria: Preliminary Report of the First Onsite Assembly of a Reusable, Low-Field MRI Scanner and Robotic Field-Mapping System in Nigeria, was accepted for a poster presentation at the ESMRMB Congress 2026.",
+      "I joined the Analysis group at the Lagos site of CAMERA’s Imaging Without Borders Summer School, a hybrid programme on building affordable, open-source MRI systems. The programme ran from 27 June to 29 August and covered scanner hardware, pulse programming, signal processing and quality assurance.",
+      "At the 10–14 August Build Lab, the Lagos team assembled the ERNIE educational scanner and a three-axis robot at the Medical Artificial Intelligence Lab. The robot moved a gaussmeter probe through the magnet bore so the team could compare field strength across 525 positions.",
+      "I co-authored the team’s preliminary report on the build and field measurements, listed as poster P449 in the ESMRMB 2026 programme. CAMERA issued my Certificate of Attendance on 3 November 2026.",
     ],
     links: [
+      { label: "Certificate of Attendance (PDF)", href: "/documents/imagine-2026-certificate-of-attendance.pdf", download: true },
+      { label: "ESMRMB poster P449", href: "/research/building-mri-capacity-in-nigeria" },
+      { label: "Official summer school programme", href: "https://event.fourwaves.com/imagine" },
       {
         label: "View LinkedIn post",
         href: "https://www.linkedin.com/feed/update/urn:li:activity:7507753718310793216/",
@@ -73,6 +76,7 @@ export const moments = [
       "It's an intensive gathering of African students with 15+ scientists from around the world: lectures, hands-on sessions, and mentoring across advanced vision architectures, diffusion models, self-supervised and multimodal learning, 3D vision, world models, fairness, and ethics.",
     ],
     links: [
+      { label: "ACVSS on my video", href: "https://x.com/ACVSS_AI/status/2086747633037803902", type: "external" },
       { label: "About ACVSS", href: "https://www.acvss.ai/", type: "external" },
     ],
   },

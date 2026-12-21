@@ -1,56 +1,6 @@
-.toolbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
-  flex-wrap: wrap;
-  padding-top: clamp(40px, 6vw, 80px);
-  padding-bottom: clamp(28px, 3vw, 40px);
-}
-.toolbarText {
-  display: grid;
-  gap: 10px;
-}
-.toolbarTitle {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(30px, 3.6vw, 48px);
-  line-height: 1.1;
-  letter-spacing: -0.015em;
-  margin: 0;
-}
-.toolbarActions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-.segmented {
-  display: inline-flex;
-  padding: 4px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--rule);
-}
-.segmented button {
-  min-height: 36px;
-  padding: 0 14px;
-  border: 0;
-  border-radius: var(--radius-full);
-  background: transparent;
-  font-size: 14px;
-  cursor: pointer;
-  transition:
-    background-color var(--dur-fast) ease,
-    color var(--dur-fast) ease;
-}
-.segmented button[aria-checked="true"] {
-  background: var(--ink);
-  color: var(--ink-inverse);
-}
-
 .sheet {
   max-width: 960px;
-  margin: 0 auto;
+  margin: clamp(40px, 6vw, 80px) auto 0;
   padding: clamp(24px, 6vw, 72px);
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -68,6 +18,7 @@
   flex-wrap: wrap;
 }
 .name {
+  font-weight: 400;
   margin: 0;
   font-family: var(--serif);
   font-size: clamp(32px, 4vw, 48px);
@@ -171,10 +122,8 @@
 }
 
 @media print {
-  .toolbar {
-    display: none;
-  }
   .sheet {
+    margin: 0;
     border: 0;
     box-shadow: none;
     padding: 0;

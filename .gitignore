@@ -42,3 +42,6 @@ next-env.d.ts
 
 # local gallery uploads (raw photos, not committed)
 gallery-source/
+
+# Original CV downloads kept outside the site
+/.local-resumes/
