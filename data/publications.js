@@ -15,7 +15,7 @@ export const publications = [
     problem: "A retrieved case can look similar for the wrong reasons. When it does, its findings leak into a report for a different patient.",
     controls: "Patient-level leakage and coincidental-overlap controls rule out chance as the explanation.",
     relatedTalk: { title: "When Retrieval Makes AI Worse", href: "/speaking" },
-    extraLinks: [{ label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFIRu" }],
+    extraLinks: [{ label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFlRu" }],
     position: "1st author",
     plain: "When does retrieval make a radiology report worse? We measure it, and trace the cause.",
     figure: { src: "/images/research/wrh-illustrative.jpg", alt: "Illustrative generated chest X-ray report with one finding copied from a retrieved case", note: "Illustrative, not a figure from the paper" },
@@ -125,7 +125,7 @@ export const researchActivity = [
     links: [
       { label: "NeurIPS", href: "https://neurips.cc/virtual/2026/poster/180540" },
       { label: "arXiv", href: "https://arxiv.org/abs/2609.31733" },
-      { label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFIRu" },
+      { label: "OpenReview", href: "https://openreview.net/forum?id=oNbPPMFlRu" },
     ],
   },
   {
