@@ -18,7 +18,7 @@ export default function About() {
     <Layout>
       <Meta
         title="About"
-        description="Emmanuel Idoko builds software for a living, researches why AI fails, and teaches: software engineer at HabariPay (GTCO), founder of AidCare, researcher in medical imaging and reliable AI, instructor at The AI Colony."
+        description="Emmanuel Idoko builds software for a living, researches why AI fails, and teaches: software engineer at HabariPay (GTCO), co-founder of AidCare, researcher in medical imaging and reliable AI, instructor at The AI Colony."
         path="/about"
         ogType="profile"
       />

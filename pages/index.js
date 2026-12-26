@@ -59,7 +59,7 @@ export default function Home() {
               "@graph": [
                 personJsonLd,
                 websiteJsonLd,
-                profilePageJsonLd("", "Emmanuel Idoko (Pidoxy): Software Engineer, AI Researcher and Founder", hero.intro),
+                profilePageJsonLd("", "Emmanuel Idoko (Pidoxy): Software Engineer, AI Researcher and Co-Founder", hero.intro),
               ],
             }),
           }}

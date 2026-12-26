@@ -44,6 +44,16 @@ const cv = {
       ],
     },
     {
+      role: "Lead, Vision Language Group",
+      org: "ML Collective Africa",
+      period: "May 2026 – Present",
+      type: "Remote",
+      bullets: [
+        "Lead a research group on grounded, reliable vision-language models for medical imaging.",
+        "First author on the group's paper When Retrieval Hurts, an oral at the Africa in AI Workshop at NeurIPS 2026.",
+      ],
+    },
+    {
       role: "Head of the AI/ML Track",
       org: "Consulting Club of Lagos",
       period: "Mar 2026 – Present",
@@ -55,11 +65,12 @@ const cv = {
       ],
     },
     {
-      role: "Founder & AI/ML Engineer",
+      role: "Co-Founder & AI Lead",
       org: "AidCare",
       period: "May 2025 – Present",
       type: "Founding",
       bullets: [
+        "Lead the AI work on a platform started with a team led by Sodiq Sanusi.",
         "Built retrieval over 500+ Nigerian clinical protocols for a frontline decision-support platform.",
         "Built public triage, language-aware guidance, and offline-friendly safety flows for care settings with limited specialist access.",
         "Shaping clinician workspace foundations with patient and consultation workflows, access control, and auditability.",

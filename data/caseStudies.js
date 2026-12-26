@@ -15,7 +15,7 @@ export const caseStudies = {
       { label: "Try public triage", href: "https://aidcare.pidoxy.com/triage", variant: "secondary" },
     ],
     details: [
-      { k: "Role", v: "Founder & AI/ML Engineer" },
+      { k: "Role", v: "Co-Founder & AI Lead" },
       { k: "Timeline", v: "May 2025 – present" },
       { k: "Live at", v: "aidcare.pidoxy.com" },
       { k: "Languages", v: "English · Hausa · Yoruba · Igbo · Pidgin" },
@@ -29,6 +29,7 @@ export const caseStudies = {
       { label: "Clinical protocols", value: "500+", caption: "Nigerian protocols indexed for retrieval" },
     ],
     sections: [
+      { id: "team", label: "The team", body: ["AidCare started in 2025 as a team effort. Sodiq Sanusi was team lead and built the frontend, Ridwan Adeyemo built the backend, Aliyyah Adebayo worked on AI research and Qudus Sanusi on product design. I lead the AI work."] },
       { id: "problem", label: "The problem", body: ["Frontline care in Nigeria runs on community health workers and primary health centres, where specialist knowledge is scarce and infrastructure is unreliable. Patients also need to know how urgent a symptom is before they know where to go."] },
       {
         id: "what",

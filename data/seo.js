@@ -23,7 +23,7 @@ export const personJsonLd = {
     `${profile.siteUrl}/speaker/emmanuel-idoko-headshot-square.jpg`,
     `${profile.siteUrl}/og.png`,
   ],
-  jobTitle: ["Software Engineer", "AI Researcher", "Founder of AidCare"],
+  jobTitle: ["Software Engineer", "AI Researcher", "Co-Founder of AidCare"],
   description:
     "Emmanuel Idoko is a software engineer, AI/ML engineer, and researcher in Lagos, Nigeria, working across clinical AI, medical imaging, computer vision, RAG, and agentic systems.",
   email: `mailto:${profile.email}`,

@@ -36,7 +36,7 @@ export default function handler(req) {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", borderTop: "2px solid #d9d4c7", paddingTop: 28, fontSize: 28, fontFamily: "sans-serif" }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
             <span style={{ fontWeight: 600 }}>Emmanuel Idoko</span>
-            <span style={{ color: "#5e606b" }}>Software engineer · AI researcher · Founder</span>
+            <span style={{ color: "#5e606b" }}>Software engineer · AI researcher · Co-founder</span>
           </div>
           <span style={{ color: "#5e606b" }}>www.pidoxy.com</span>
         </div>

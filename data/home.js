@@ -38,7 +38,7 @@ export const selectedWork = [
     image: "/images/work/aidcare.jpg",
     imageAlt: "AidCare landing page and community health worker home screen",
     status: "Live",
-    meta: "Founder & AI/ML Engineer",
+    meta: "Co-Founder & AI Lead",
     desc: "Clinical decision support for frontline care in Nigeria: triage, referrals and clinician review in five languages.",
     more: "Read the case study",
   },

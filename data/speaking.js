@@ -37,7 +37,7 @@ export const credibility = [
   { lead: "SharpXR", rest: "Published · MIRASOL Workshop, MICCAI 2025" },
   { lead: "VAMAE", rest: "Presented · ICPR 2026, Lyon" },
   { lead: "ACVSS 2026", rest: "Selected 1 of 31 from 312 · full grant, Accra" },
-  { lead: "AidCare", rest: "Founder · clinical decision-support platform" },
+  { lead: "AidCare", rest: "Co-founder · clinical decision-support platform" },
   { lead: "HabariPay (GTCO)", rest: "Software engineer · enterprise events software" },
 ];
 
@@ -47,7 +47,7 @@ export const affiliationGroups = [
   {
     label: "Work",
     items: [
-      "Founder & AI/ML Engineer, AidCare",
+      "Co-Founder & AI Lead, AidCare",
       "Software Engineer, HabariPay (GTCO's fintech subsidiary)",
       "Head of AI and ML, Consulting Club of Lagos",
     ],
@@ -56,6 +56,7 @@ export const affiliationGroups = [
     label: "Research & Community",
     items: [
       "Pre-doctoral Research Fellow, Fatima Institute",
+      "Lead, Vision Language Group, ML Collective Africa",
       "Independent ML Researcher, ML Collective",
       "Project Lead, Unilag Data Community (trained 250+ students)",
     ],
@@ -102,12 +103,12 @@ export const bios = [
   {
     label: "Standard speaker bio",
     words: "≈130 words",
-    text: "Emmanuel Idoko is a software engineer, AI researcher, and technical speaker whose work spans computer vision, multimodal learning, medical AI, agentic systems, and production software engineering.\n\nHis research includes SharpXR, a structure-aware approach to pediatric chest X-ray denoising published at the MIRASOL Workshop at MICCAI 2025; VAMAE, vessel-aware masked autoencoders for OCT angiography presented at ICPR 2026; and When Retrieval Hurts, an oral presentation at the Africa in AI Workshop at NeurIPS 2026.\n\nAlongside his research, Emmanuel builds applied AI systems. He founded AidCare, a clinical decision-support platform combining retrieval, multimodal document ingestion, and AI-assisted reasoning, and works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHe regularly teaches, presents research, moderates technical discussions, and speaks with engineering and student communities about AI, computer vision, software systems, research, and building technology that survives beyond the demo.",
+    text: "Emmanuel Idoko is a software engineer, AI researcher, and technical speaker whose work spans computer vision, multimodal learning, medical AI, agentic systems, and production software engineering.\n\nHis research includes SharpXR, a structure-aware approach to pediatric chest X-ray denoising published at the MIRASOL Workshop at MICCAI 2025; VAMAE, vessel-aware masked autoencoders for OCT angiography presented at ICPR 2026; and When Retrieval Hurts, an oral presentation at the Africa in AI Workshop at NeurIPS 2026.\n\nAlongside his research, Emmanuel builds applied AI systems. He co-founded AidCare, a clinical decision-support platform combining retrieval, multimodal document ingestion, and AI-assisted reasoning, and works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHe regularly teaches, presents research, moderates technical discussions, and speaks with engineering and student communities about AI, computer vision, software systems, research, and building technology that survives beyond the demo.",
   },
   {
     label: "Extended bio",
     words: "≈240 words",
-    text: "Emmanuel Idoko is a software engineer, AI researcher, builder, and technical speaker interested in a central question: how do we build intelligent systems that remain useful, reliable, and grounded when they encounter the complexity of the real world? His work spans computer vision, multimodal learning, medical artificial intelligence, retrieval-augmented systems, agentic AI, and production software engineering.\n\nAs a researcher, Emmanuel has contributed to work in medical imaging and representation learning. He co-authored SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays, published at the MIRASOL Workshop at MICCAI 2025, exploring how image enhancement can preserve clinically meaningful structure rather than optimizing perceptual quality alone. He also contributed to VAMAE: Vessel-Aware Masked Autoencoders for OCT Angiography, presented at ICPR 2026, and presented his first-author paper When Retrieval Hurts at the Africa in AI Workshop at NeurIPS 2026. In 2026, he was selected as one of 31 participants from 312 applicants for the African Computer Vision Summer School at the Google AI Community Center in Accra.\n\nHis engineering work is similarly interdisciplinary. Emmanuel founded AidCare, a clinical decision-support platform for healthcare environments where specialist knowledge may be limited, and works as a software engineer at HabariPay, GTCO's fintech subsidiary, having previously built AI and data systems in banking, cloud engineering, and information retrieval.\n\nBeyond research and product development, Emmanuel teaches AI and machine-learning concepts, presents research, facilitates paper-reading sessions, moderates technical conversations, and works with student and developer communities. His talks sit at the intersection of research insight and engineering reality: not just how a model works, but why it fails, how it is evaluated, and what happens when it meets production constraints.",
+    text: "Emmanuel Idoko is a software engineer, AI researcher, builder, and technical speaker interested in a central question: how do we build intelligent systems that remain useful, reliable, and grounded when they encounter the complexity of the real world? His work spans computer vision, multimodal learning, medical artificial intelligence, retrieval-augmented systems, agentic AI, and production software engineering.\n\nAs a researcher, Emmanuel has contributed to work in medical imaging and representation learning. He co-authored SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays, published at the MIRASOL Workshop at MICCAI 2025, exploring how image enhancement can preserve clinically meaningful structure rather than optimizing perceptual quality alone. He also contributed to VAMAE: Vessel-Aware Masked Autoencoders for OCT Angiography, presented at ICPR 2026, and presented his first-author paper When Retrieval Hurts at the Africa in AI Workshop at NeurIPS 2026. In 2026, he was selected as one of 31 participants from 312 applicants for the African Computer Vision Summer School at the Google AI Community Center in Accra.\n\nHis engineering work is similarly interdisciplinary. Emmanuel co-founded AidCare, a clinical decision-support platform for healthcare environments where specialist knowledge may be limited, and works as a software engineer at HabariPay, GTCO's fintech subsidiary, having previously built AI and data systems in banking, cloud engineering, and information retrieval.\n\nBeyond research and product development, Emmanuel teaches AI and machine-learning concepts, presents research, facilitates paper-reading sessions, moderates technical conversations, and works with student and developer communities. His talks sit at the intersection of research insight and engineering reality: not just how a model works, but why it fails, how it is evaluated, and what happens when it meets production constraints.",
   },
   {
     label: "Research / academic bio",
@@ -134,12 +135,12 @@ export const mcIntros = [
   {
     label: "Standard MC introduction",
     words: "≈85 words",
-    text: "Our next speaker is Emmanuel Idoko, a software engineer and AI researcher working across computer vision, multimodal AI, medical intelligence, and production software systems.\n\nHis research includes work published at the MICCAI 2025 MIRASOL Workshop and presented at ICPR 2026, and he is the founder of AidCare, a clinical AI platform. He also works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHis work combines research with building real systems, and today he'll be sharing some of the lessons from that intersection. Please welcome Emmanuel Idoko.",
+    text: "Our next speaker is Emmanuel Idoko, a software engineer and AI researcher working across computer vision, multimodal AI, medical intelligence, and production software systems.\n\nHis research includes work published at the MICCAI 2025 MIRASOL Workshop and presented at ICPR 2026, and he is a co-founder of AidCare, a clinical AI platform. He also works as a software engineer at HabariPay, GTCO's fintech subsidiary.\n\nHis work combines research with building real systems, and today he'll be sharing some of the lessons from that intersection. Please welcome Emmanuel Idoko.",
   },
   {
     label: "15-second MC introduction",
     words: "≈45 words",
-    text: "Emmanuel Idoko is a software engineer and AI researcher working across computer vision, medical AI, multimodal systems, and production engineering. His work has appeared at MICCAI-affiliated venues and ICPR, and he is the founder of clinical AI platform AidCare. Please welcome Emmanuel Idoko.",
+    text: "Emmanuel Idoko is a software engineer and AI researcher working across computer vision, medical AI, multimodal systems, and production engineering. His work has appeared at MICCAI-affiliated venues and ICPR, and he is a co-founder of clinical AI platform AidCare. Please welcome Emmanuel Idoko.",
   },
 ];
 

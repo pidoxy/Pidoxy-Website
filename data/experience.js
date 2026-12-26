@@ -9,6 +9,16 @@ export const fellowship = {
 
 export const service = [
   {
+    when: "Oct 2026",
+    title: "Peer reviewer · Africa in AI Workshop at NeurIPS",
+    detail: "Reviewed two submissions for the 2026 workshop.",
+  },
+  {
+    when: "Sep 2026",
+    title: "Peer reviewer · GlobalSouthAI Workshop at NeurIPS",
+    detail: "Reviewed three submissions for the 2026 workshop.",
+  },
+  {
     when: "Jul 2026",
     title: "Peer reviewer · MIRASOL Workshop at MICCAI",
     detail: "Completed three peer reviews for the 2026 workshop on medical image computing in resource-constrained settings.",
@@ -32,6 +42,14 @@ export const experience = [
       "I built and teach the first cohort of AI for Software Engineering, an eight-week course on The AI Colony Academy's Thinkific platform, so I own both the recorded content and the live delivery. The Genesis Cohort began on 28 September 2026.",
   },
   {
+    role: "Lead, Vision Language Group",
+    org: "ML Collective Africa",
+    period: "May 2026 – Present",
+    links: [{ label: "When Retrieval Hurts", href: "/research/when-retrieval-hurts" }],
+    detail:
+      "I lead a research group on grounded, reliable vision-language models for medical imaging. Our paper When Retrieval Hurts was an oral at the Africa in AI Workshop at NeurIPS 2026.",
+  },
+  {
     role: "Head of the AI/ML Track",
     org: "Consulting Club of Lagos",
     period: "Mar 2026 – Present",
@@ -40,11 +58,11 @@ export const experience = [
       "I lead the AI & ML Track, an eleven-week programme that trains emerging consultants to evaluate, scope and recommend responsible AI for Nigerian organisations. I designed the curriculum, run the sessions and bring in industry speakers. The Fall 2026 cycle began on 22 October and ends with a Demo Day on 14 January 2027.",
   },
   {
-    role: "Founder & AI/ML Engineer",
+    role: "Co-Founder & AI Lead",
     org: "AidCare",
     period: "May 2025 – Present",
     detail:
-      "Clinical AI platform for Nigerian frontline care, with public triage, language-aware guidance, offline-friendly safety flows, and clinician workspace foundations.",
+      "Clinical AI platform for Nigerian frontline care, started with a team led by Sodiq Sanusi. I lead the AI work. It has public triage, language-aware guidance, offline-friendly safety flows, and clinician workspace foundations.",
   },
   {
     role: "Software Engineer",

@@ -1,12 +1,12 @@
 # Emmanuel Idoko (Pidoxy)
 
-> I'm Emmanuel Idoko, a pre-doctoral research fellow at the Fatima Institute. I study medical imaging and reliable AI, build software at HabariPay (GTCO) and founded AidCare. Based in Lagos, Nigeria. Online handle: Pidoxy (@pidoxy on GitHub, YouTube and Devpost; @pidoxy_ on X).
+> I'm Emmanuel Idoko, a pre-doctoral research fellow at the Fatima Institute. I study medical imaging and reliable AI, build software at HabariPay (GTCO) and co-founded AidCare. Based in Lagos, Nigeria. Online handle: Pidoxy (@pidoxy on GitHub, YouTube and Devpost; @pidoxy_ on X).
 
 I'm Emmanuel Idoko. I build software for a living, research AI because I want to know why it fails, and teach because explaining something is the best test of understanding it.
 
-I'm a software engineer at HabariPay, GTCO's fintech subsidiary. I founded AidCare, a clinical decision-support platform for frontline care in Nigeria, and I lead AI and ML at the Consulting Club of Lagos.
+I'm a software engineer at HabariPay, GTCO's fintech subsidiary. I co-founded AidCare, a clinical decision-support platform for frontline care in Nigeria, and I lead AI and ML at the Consulting Club of Lagos.
 
-At the Fatima Institute, I study self-verifying AI agents for cochlear image analysis. My research with ML Collective and collaborators covers medical imaging, computer vision and reliable AI: SharpXR (MIRASOL Workshop, MICCAI 2025), VAMAE (ICPR 2026) and When Retrieval Hurts (Africa in AI at NeurIPS 2026), which I presented virtually as first author.
+At the Fatima Institute, I study self-verifying AI agents for cochlear image analysis. I also lead the Vision Language group at ML Collective Africa. My research with ML Collective and collaborators covers medical imaging, computer vision and reliable AI: SharpXR (MIRASOL Workshop, MICCAI 2025), VAMAE (ICPR 2026) and When Retrieval Hurts (Africa in AI at NeurIPS 2026), which I presented virtually as first author.
 
 I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, and help run communities at GDSC UNILAG and Data Community UNILAG. I've built at 23 hackathons, and mentored a student team through building AccessLearn, which placed second at AFRETEC. I'm completing a B.Sc. in Computer Science at the University of Lagos.
 
@@ -31,8 +31,9 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 
 - Pre-doctoral Research Fellow, Fatima Institute for Global AI Research (Dec 2026 – Present)
 - Instructor, AI for Software Engineering, The AI Colony Academy (Jul 2026 – Present)
+- Lead, Vision Language Group, ML Collective Africa (May 2026 – Present)
 - Head of the AI/ML Track, Consulting Club of Lagos (Mar 2026 – Present)
-- Founder & AI/ML Engineer, AidCare (May 2025 – Present)
+- Co-Founder & AI Lead, AidCare (May 2025 – Present)
 - Software Engineer, HabariPay – GTCO (Sep 2024 – Present)
 - Independent ML Researcher, ML Collective (Sep 2024 – Present)
 - Software Engineer & AI Researcher, NitHub (UNILAG Innovation Hub) (Feb 2023 – Present)

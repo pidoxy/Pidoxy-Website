@@ -41,7 +41,7 @@ export const hero = {
   now: { text: "When Retrieval Hurts · Africa in AI at NeurIPS 2026 · Oral 2.4", href: "/research/when-retrieval-hurts" },
   headline: "I study how intelligent systems work, and build the ones people depend on.",
   intro:
-    "I'm Emmanuel Idoko, a pre-doctoral research fellow at the Fatima Institute. I study medical imaging and reliable AI, build software at HabariPay (GTCO) and founded AidCare.",
+    "I'm Emmanuel Idoko, a pre-doctoral research fellow at the Fatima Institute. I study medical imaging and reliable AI, build software at HabariPay (GTCO) and co-founded AidCare.",
 };
 
 // Credibility anchors for the home proof strip (scrolls as a marquee).
@@ -60,10 +60,10 @@ export const proofStrip = [
 
 // "Where I'm spending my time" on the home page.
 export const spendingTime = [
-  { org: "AidCare", role: "Founder & AI/ML Engineer", href: "/engineering/aidcare" },
+  { org: "AidCare", role: "Co-Founder & AI Lead", href: "/engineering/aidcare" },
   { org: "HabariPay (GTCO)", role: "Software Engineer", href: "/about#experience" },
   { org: "The AI Colony", role: "Instructor, AI for Software Engineering", href: "https://www.theaicolonyacademy.com/courses/ai-for-swe" },
-  { org: "ML Collective", role: "Independent ML Researcher", href: "/research" },
+  { org: "ML Collective", role: "Lead, Vision Language Group", href: "/research" },
   { org: "Consulting Club of Lagos", role: "Head of the AI/ML Track", href: "/talks#ccl-ai-ml-track" },
   { org: "University of Lagos", role: "B.Sc. Computer Science", href: "/about" },
 ];
@@ -72,8 +72,8 @@ export const spendingTime = [
 export const aboutHeadline = "A builder, with questions.";
 export const aboutProse = [
   "I'm Emmanuel Idoko. I build software for a living, research AI because I want to know why it fails, and teach because explaining something is the best test of understanding it.",
-  "I'm a software engineer at HabariPay, GTCO's fintech subsidiary. I founded AidCare, a clinical decision-support platform for frontline care in Nigeria, and I lead AI and ML at the Consulting Club of Lagos.",
-  "At the Fatima Institute, I study self-verifying AI agents for cochlear image analysis. My research with ML Collective and collaborators covers medical imaging, computer vision and reliable AI: SharpXR (MIRASOL Workshop, MICCAI 2025), VAMAE (ICPR 2026) and When Retrieval Hurts (Africa in AI at NeurIPS 2026), which I presented virtually as first author.",
+  "I'm a software engineer at HabariPay, GTCO's fintech subsidiary. I co-founded AidCare, a clinical decision-support platform for frontline care in Nigeria, and I lead AI and ML at the Consulting Club of Lagos.",
+  "At the Fatima Institute, I study self-verifying AI agents for cochlear image analysis. I also lead the Vision Language group at ML Collective Africa. My research with ML Collective and collaborators covers medical imaging, computer vision and reliable AI: SharpXR (MIRASOL Workshop, MICCAI 2025), VAMAE (ICPR 2026) and When Retrieval Hurts (Africa in AI at NeurIPS 2026), which I presented virtually as first author.",
   "I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, and help run communities at GDSC UNILAG and Data Community UNILAG. I've built at 23 hackathons, and mentored a student team through building AccessLearn, which placed second at AFRETEC. I'm completing a B.Sc. in Computer Science at the University of Lagos.",
 ];
 

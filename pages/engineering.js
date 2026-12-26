@@ -61,7 +61,7 @@ export default function Engineering() {
           <p className="eyebrow">Engineering</p>
           <h1 className={ui.displayXL}>From an idea to something people use.</h1>
           <p className={ui.bodyL}>
-            Production software at a fintech, a clinical AI product I founded, agentic platforms, and the hackathon builds that taught me to ship under pressure. Most come with a recorded demo.
+            Production software at a fintech, a clinical AI product I co-founded, agentic platforms, and the hackathon builds that taught me to ship under pressure. Most come with a recorded demo.
           </p>
           <div className={e.filter} role="group" aria-label="Filter projects">
             {FILTERS.map((f) => (
@@ -84,7 +84,7 @@ export default function Engineering() {
             <div className={s.featureText}>
               <div className={s.metaRow}>
                 <StatusPill status="Live" />
-                <span className="mono">Founder & AI/ML Engineer · May 2025 –</span>
+                <span className="mono">Co-Founder & AI Lead · May 2025 –</span>
               </div>
               <h2 className={ui.displayL}>AidCare</h2>
               <p className={ui.bodyL} style={{ fontSize: 16 }}>
