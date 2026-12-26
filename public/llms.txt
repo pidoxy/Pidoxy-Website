@@ -27,6 +27,10 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 - [Building MRI Capacity in Nigeria: Preliminary Report of the First Onsite Assembly of a Reusable, Low-Field MRI Scanner and Robotic Field-Mapping System in Nigeria](https://www.pidoxy.com/research/building-mri-capacity-in-nigeria): ESMRMB 2026, Girona · Poster P449, 2026. Conference abstract. The Lagos IMAGINE team assembled a reusable low-field MRI training system and used a three-axis robot to map its magnetic field.
 - [SharpXR: Structure-Aware Denoising for Pediatric Chest X-Rays](https://www.pidoxy.com/research/sharpxr): MIRASOL Workshop, MICCAI 2025, pp. 83–92, 2025. Published. Structure-preserving denoising that lifts downstream pneumonia classification from 88.8% to 92.5%.
 
+## Writing
+
+- [When the evidence is the problem](https://www.pidoxy.com/writing/when-the-evidence-is-the-problem): We gave a medical AI similar past cases to learn from. Its reports got twice as good, and three in four of them contained a finding that belonged to someone else.
+
 ## Current roles
 
 - Pre-doctoral Research Fellow, Fatima Institute for Global AI Research (Dec 2026 – Present)

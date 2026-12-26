@@ -1,4 +1,16 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { NextConfig } from "next";
+
+// The Writing link appears once an article is published; `npm run dev` also
+// counts drafts so they can be previewed.
+function hasWriting() {
+  const dir = path.join(process.cwd(), "content", "writing");
+  if (!fs.existsSync(dir)) return false;
+  const articles = fs.readdirSync(dir).filter((f) => /^[a-z0-9][a-z0-9-]*\.md$/.test(f));
+  if (process.env.NODE_ENV === "development") return articles.length > 0;
+  return articles.some((f) => !/^draft:\s*true\s*$/m.test(fs.readFileSync(path.join(dir, f), "utf8").split("\n---")[0]));
+}
 
 // The Leak Desk artifact is hosted on claude.ai (it calls Claude live via the
 // artifact runtime, which only exists there). The sysconf subdomain points at it.
@@ -22,6 +34,7 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  env: { NEXT_PUBLIC_HAS_WRITING: hasWriting() ? "1" : "" },
   images: {
     // Serve AVIF/WebP at card size instead of the original JPEG/PNG.
     formats: ["image/avif", "image/webp"],

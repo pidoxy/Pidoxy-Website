@@ -8,10 +8,14 @@ import { profile } from "../data/profile";
 import { eventForClick, track } from "../lib/track";
 import styles from "../styles/Layout.module.css";
 
+// Linked only once there is something to read (set in next.config.ts).
+const WRITING = process.env.NEXT_PUBLIC_HAS_WRITING ? [{ label: "Writing", href: "/writing" }] : [];
+
 const NAV = [
   { label: "Research", href: "/research" },
   { label: "Engineering", href: "/engineering" },
   { label: "Talks", href: "/talks" },
+  ...WRITING,
   { label: "About", href: "/about" },
 ];
 
@@ -35,6 +39,7 @@ const SITE = [
   { label: "Research", href: "/research" },
   { label: "Engineering", href: "/engineering" },
   { label: "Talks", href: "/talks" },
+  ...WRITING,
   { label: "About", href: "/about" },
   { label: "Speaker kit", href: "/speaking" },
   { label: "CV", href: "/cv" },

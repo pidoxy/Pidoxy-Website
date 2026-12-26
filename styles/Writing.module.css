@@ -1,0 +1,498 @@
+/* ─── Writing: index and article ─────────────────────────────────────────
+   Set like a printed journal: one serif column, notes in the margin, and
+   labels kept small and quiet. */
+
+/* Index */
+.indexHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding-top: clamp(32px, 4vw, 56px);
+}
+.indexNote {
+  margin: 0;
+  font-size: 15px;
+  color: var(--secondary);
+}
+.indexNote a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 4px;
+}
+.indexNote a:hover {
+  text-decoration-color: var(--accent);
+}
+.lead {
+  display: grid;
+  gap: 32px;
+  padding-top: clamp(56px, 8vw, 120px);
+}
+.leadLink {
+  display: grid;
+  gap: clamp(20px, 2.4vw, 32px);
+}
+.leadTitle {
+  margin: 0;
+  max-width: 16ch;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(44px, 8vw, 112px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  transition: color var(--dur-base) var(--ease-out);
+}
+.leadLink:hover .leadTitle {
+  color: var(--accent);
+}
+.leadDek {
+  margin: 0;
+  max-width: 46ch;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.45;
+  color: var(--secondary);
+  text-wrap: pretty;
+}
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  margin: 0;
+  color: var(--secondary);
+}
+.byline a:hover {
+  color: var(--ink);
+}
+.draft {
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  border-bottom: 1px solid var(--rule);
+}
+.row {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr) auto;
+  gap: 32px;
+  align-items: baseline;
+  padding: 28px 0;
+  border-top: 1px solid var(--rule);
+}
+.rowDate,
+.rowTime {
+  color: var(--secondary);
+}
+.rowTime {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.rowText {
+  display: grid;
+  gap: 6px;
+}
+.rowTitle {
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.3vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  transition: color var(--dur-fast) ease;
+}
+.row:hover .rowTitle {
+  color: var(--accent);
+}
+.rowDek {
+  max-width: 62ch;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--secondary);
+}
+@media (max-width: 720px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px 16px;
+  }
+  .rowText {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+/* Article: contents, text, notes. The text column holds about 68 characters. */
+.article {
+  --col: 680px;
+  --note: 244px;
+  --note-gap: 48px;
+}
+.head {
+  display: grid;
+  justify-items: start;
+  gap: 28px;
+  padding-top: clamp(32px, 4vw, 56px);
+}
+.title {
+  margin: clamp(16px, 4vw, 56px) 0 0;
+  max-width: 18ch;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(42px, 6.8vw, 92px);
+  line-height: 1.02;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+.dek {
+  margin: 0;
+  max-width: 44ch;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.45;
+  color: var(--secondary);
+  text-wrap: pretty;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 200px minmax(0, var(--col)) var(--note);
+  column-gap: var(--note-gap);
+  justify-content: space-between;
+  padding-top: clamp(48px, 7vw, 104px);
+}
+.layout > :last-child {
+  grid-column: 2;
+}
+.contents > nav {
+  position: sticky;
+}
+
+.prose {
+  min-width: 0;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.68;
+  font-feature-settings: "liga", "kern", "onum";
+  hanging-punctuation: first;
+}
+.prose > :global(*) {
+  margin: 0 0 1.35em;
+}
+.prose > :global(*:last-child) {
+  margin-bottom: 0;
+}
+.prose :global(p) {
+  text-wrap: pretty;
+}
+.prose > :global(p:first-child)::first-letter {
+  float: left;
+  padding: 0.045em 0.09em 0 0;
+  font-size: 5.7em;
+  font-weight: 300;
+  line-height: 0.74;
+  color: var(--accent);
+}
+.prose :global(strong) {
+  font-weight: 600;
+}
+.prose :global(a) {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color var(--dur-fast) ease;
+}
+.prose :global(a:hover) {
+  color: var(--accent);
+}
+.prose > :global(h2) {
+  margin: 2.2em 0 0.7em;
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.prose > :global(h3) {
+  margin: 1.9em 0 0.5em;
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.prose :global(ul),
+.prose :global(ol) {
+  padding-left: 1.3em;
+}
+.prose :global(li) {
+  margin-bottom: 0.45em;
+}
+.prose :global(li)::marker {
+  color: var(--accent);
+}
+.prose > :global(blockquote) {
+  margin: 1.9em 0;
+  padding: 0;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+  font-weight: 300;
+}
+.prose > :global(blockquote) :global(p) {
+  margin: 0;
+  text-wrap: balance;
+}
+.prose > :global(hr) {
+  width: 64px;
+  height: 1px;
+  margin: 3em auto;
+  border: 0;
+  background: var(--accent);
+}
+
+/* Figures. `wide` runs into the note margin on large screens. */
+.prose > :global(figure) {
+  margin: 2.4em 0;
+}
+.prose :global(figure img) {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+.prose :global(figure svg) {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.prose :global(figcaption) {
+  margin-top: 14px;
+  max-width: 60ch;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--secondary);
+}
+.prose > :global(figure.wide) {
+  clear: both;
+  width: calc(100% + var(--note) + var(--note-gap));
+}
+
+/* Tables, code and maths */
+.prose :global(.tableWrap) {
+  overflow-x: auto;
+  margin: 2em 0;
+}
+.prose :global(table) {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.prose :global(th),
+.prose :global(td) {
+  padding: 12px 20px 12px 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: baseline;
+}
+.prose :global(th) {
+  font-weight: 500;
+  color: var(--secondary);
+  border-bottom-color: var(--rule-strong);
+}
+.prose :global([align="right"]) {
+  text-align: right;
+}
+.prose :global(th:last-child),
+.prose :global(td:last-child) {
+  padding-right: 0;
+}
+.prose :global(code) {
+  font-family: var(--mono);
+  font-size: 0.82em;
+}
+.prose :global(:not(pre) > code) {
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+  background: var(--tint);
+}
+.prose > :global(pre) {
+  overflow-x: auto;
+  margin: 2em 0;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: var(--tint);
+  line-height: 1.7;
+}
+.prose :global(pre code) {
+  font-size: 14px;
+}
+.prose :global(.hljs-comment) {
+  color: var(--secondary);
+}
+.prose :global(.hljs-keyword),
+.prose :global(.hljs-built_in),
+.prose :global(.hljs-literal) {
+  color: var(--accent);
+}
+.prose :global(.hljs-title),
+.prose :global(.hljs-section) {
+  font-weight: 500;
+}
+.prose :global(math) {
+  font-family: "STIX Two Math", "Cambria Math", "Noto Sans Math", math;
+}
+/* Keep a bar or hat clear of the letter under it */
+.prose :global(mover[accent="true"] > mo) {
+  padding-bottom: 0.12em;
+}
+.prose :global(math[display="block"]) {
+  margin: 1.8em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  font-size: 1.1em;
+}
+
+/* Margin notes */
+.prose :global(.noteNum) {
+  padding: 0 0.15em;
+  font-family: var(--sans);
+  font-size: 0.62em;
+  font-weight: 600;
+  line-height: 0;
+  vertical-align: super;
+  color: var(--accent);
+}
+.prose :global(.noteBody) {
+  float: right;
+  clear: right;
+  width: var(--note);
+  margin: 0.3em calc(-1 * (var(--note) + var(--note-gap))) 1.4em 0;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+  color: var(--secondary);
+}
+.prose :global(.noteIndex) {
+  margin-right: 0.5em;
+  font-weight: 600;
+  color: var(--accent);
+}
+.prose :global(.noteToggle) {
+  display: none;
+}
+
+/* Where an essay leads next */
+.related {
+  display: grid;
+  gap: 10px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule-strong);
+}
+.relatedTitle {
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -0.012em;
+  transition: color var(--dur-fast) ease;
+}
+.related:hover .relatedTitle {
+  color: var(--accent);
+}
+.relatedNote {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--secondary);
+}
+
+/* No room for the contents list: keep text and notes. */
+@media (max-width: 1360px) {
+  .layout {
+    grid-template-columns: minmax(0, var(--col)) var(--note);
+    justify-content: center;
+  }
+  .contents {
+    display: none;
+  }
+  .layout > :last-child {
+    grid-column: 1;
+  }
+}
+/* No room for the margin: notes open in place when their number is tapped. */
+@media (max-width: 1080px) {
+  .layout {
+    grid-template-columns: minmax(0, var(--col));
+  }
+  .prose > :global(figure.wide) {
+    width: 100%;
+  }
+  .prose :global(.noteToggle) {
+    display: inline;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+  }
+  .prose :global(.noteNum) {
+    position: relative;
+    display: inline-block;
+    min-width: 18px;
+    margin: 0 2px;
+    padding: 0 5px;
+    border-radius: var(--radius-full);
+    background: var(--accent-soft);
+    font-size: 12px;
+    line-height: 18px;
+    text-align: center;
+    vertical-align: 0.35em;
+    cursor: pointer;
+  }
+  /* A finger-sized target around a small number */
+  .prose :global(.noteNum)::after {
+    content: "";
+    position: absolute;
+    inset: -12px -10px;
+  }
+  .prose :global(.noteToggle:focus-visible + .noteNum) {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .prose :global(.noteToggle:checked + .noteNum) {
+    background: var(--accent);
+    color: var(--bg);
+  }
+  .prose :global(.noteBody) {
+    display: none;
+  }
+  .prose :global(.noteToggle:checked ~ .noteBody) {
+    display: block;
+    float: none;
+    width: auto;
+    margin: 0.8em 0;
+    padding: 14px 18px;
+    border-radius: var(--radius-md);
+    background: var(--tint);
+    font-size: 15px;
+  }
+  .prose :global(.noteIndex) {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .prose {
+    font-size: 18.5px;
+    line-height: 1.65;
+  }
+}

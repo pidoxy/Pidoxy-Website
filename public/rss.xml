@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Emmanuel Idoko: Writing</title>
+    <link>https://www.pidoxy.com/writing</link>
+    <atom:link href="https://www.pidoxy.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Essays on how intelligent systems work, and where they break.</description>
+    <language>en</language>
+    <item>
+      <title>When the evidence is the problem</title>
+      <link>https://www.pidoxy.com/writing/when-the-evidence-is-the-problem</link>
+      <guid>https://www.pidoxy.com/writing/when-the-evidence-is-the-problem</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 GMT</pubDate>
+      <description>We gave a medical AI similar past cases to learn from. Its reports got twice as good, and three in four of them contained a finding that belonged to someone else.</description>
+    </item>
+  </channel>
+</rss>

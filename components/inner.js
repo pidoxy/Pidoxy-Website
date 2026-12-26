@@ -56,21 +56,32 @@ export function Figure({ src, alt, note, ratio = "10 / 7", contain = false, size
   );
 }
 
-// Highlights the section currently in view. Sections are matched by id.
+// Highlights the section being read: the last one whose top has passed the
+// upper third of the screen. Works for sections and for bare headings, and
+// stays right after a jump. Items are matched by id.
 export function Toc({ items }) {
   const [active, setActive] = useState(items[0]?.id);
   useEffect(() => {
     const els = items.map((i) => document.getElementById(i.id)).filter(Boolean);
     if (!els.length) return undefined;
-    const io = new IntersectionObserver(
-      (entries) => {
-        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible[0]) setActive(visible[0].target.id);
-      },
-      { rootMargin: "-20% 0px -65% 0px" }
-    );
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const line = window.innerHeight * 0.35;
+      const passed = els.filter((el) => el.getBoundingClientRect().top <= line);
+      setActive((passed[passed.length - 1] || els[0]).id);
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, [items]);
   return (
     <nav className={styles.toc} aria-label="Contents">

@@ -96,6 +96,7 @@ const SECTION_NAMES = {
   research: "Research",
   engineering: "Engineering",
   talks: "Talks",
+  writing: "Writing",
   about: "About",
   speaking: "Speaker kit",
   moments: "Moments",

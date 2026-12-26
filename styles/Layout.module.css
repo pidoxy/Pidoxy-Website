@@ -173,6 +173,7 @@
   color: var(--ink-inverse);
   font-size: 14px;
   font-weight: 500;
+  white-space: nowrap;
   transition: transform var(--dur-fast) var(--ease-out);
 }
 .talk:active {
@@ -181,6 +182,13 @@
 
 .burger {
   display: none;
+}
+
+/* Five menu items leave no room for the clock on small laptops. */
+@media (max-width: 1040px) {
+  .clock {
+    display: none;
+  }
 }
 
 @media (max-width: 900px) {

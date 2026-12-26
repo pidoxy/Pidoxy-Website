@@ -1,4 +1,4 @@
-// Writes public/sitemap.xml, public/robots.txt and public/llms.txt from the
+// Writes public/sitemap.xml, public/robots.txt, public/rss.xml and public/llms.txt from the
 // site's data files, so search engines and AI assistants always see the same
 // facts the pages render. Runs before every build (npm "prebuild").
 import { execFileSync } from "node:child_process";
@@ -16,6 +16,9 @@ const { experience } = await load("experience.js");
 const { honors } = await load("honors.js");
 const { talks } = await load("talks.js");
 const { projects } = await load("projects.js");
+
+const { listArticles } = await import(path.join(root, "lib", "writing.js"));
+const articles = listArticles({ drafts: false });
 
 const site = profile.siteUrl;
 
@@ -43,6 +46,8 @@ const routes = [
   { path: "/cv", priority: "0.8", files: ["pages/cv.js"] },
   ...publications.map((p) => ({ path: `/research/${p.slug}`, priority: "0.8", files: ["pages/research/[slug].js", "data/publications.js"] })),
   ...Object.keys(caseStudies).map((slug) => ({ path: `/engineering/${slug}`, priority: "0.8", files: ["pages/engineering/[slug].js", "data/caseStudies.js"] })),
+  ...(articles.length ? [{ path: "/writing", priority: "0.9", files: ["content/writing"] }] : []),
+  ...articles.map((a) => ({ path: `/writing/${a.slug}`, priority: "0.8", files: [`content/writing/${a.slug}.md`] })),
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -89,7 +94,7 @@ ${aboutProse.join("\n\n")}
 
 ${publications.map((p) => `- [${p.title}](${site}/research/${p.slug}): ${p.venue}, ${p.year}. ${p.status}. ${p.plain}`).join("\n")}
 
-## Current roles
+${articles.length ? `## Writing\n\n${articles.map((a) => `- [${a.title}](${site}/writing/${a.slug}): ${a.dek}`).join("\n")}\n\n` : ""}## Current roles
 
 ${current.map((e) => `- ${e.role}, ${e.org} (${e.period})`).join("\n")}
 
@@ -118,6 +123,30 @@ ${aboutFacts.profiles.map((p) => `- ${p.label}: ${p.href}`).join("\n")}
 `;
 
 writeFileSync(path.join(root, "public", "sitemap.xml"), sitemap);
+const xml = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const rss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Emmanuel Idoko: Writing</title>
+    <link>${site}/writing</link>
+    <atom:link href="${site}/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Essays on how intelligent systems work, and where they break.</description>
+    <language>en</language>
+${articles
+  .map(
+    (a) => `    <item>
+      <title>${xml(a.title)}</title>
+      <link>${site}/writing/${a.slug}</link>
+      <guid>${site}/writing/${a.slug}</guid>
+      <pubDate>${new Date(`${a.date}T08:00:00Z`).toUTCString()}</pubDate>
+      <description>${xml(a.dek)}</description>
+    </item>`
+  )
+  .join("\n")}
+  </channel>
+</rss>
+`;
+writeFileSync(path.join(root, "public", "rss.xml"), rss);
 writeFileSync(path.join(root, "public", "robots.txt"), robots);
 writeFileSync(path.join(root, "public", "llms.txt"), llms);
 console.log(`SEO files written: ${routes.length} sitemap URLs, llms.txt ${llms.length} chars.`);
