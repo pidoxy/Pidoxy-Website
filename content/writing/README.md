@@ -16,6 +16,8 @@
 
    ```yaml
    updated: 2027-02-01
+   fullTitle: 2026, a year in review   # if the title is too short to stand alone in search and RSS
+   description: What Google shows      # if the dek is too vague for search; about 150 characters
    original: { name: Medium, url: "https://..." }   # if it first appeared elsewhere
    related: { label: The paper, title: When Retrieval Hurts, note: A line about it, href: /research/when-retrieval-hurts }
    ```

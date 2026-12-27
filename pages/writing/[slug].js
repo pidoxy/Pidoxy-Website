@@ -26,7 +26,7 @@ export default function Article({ article: a, newer, older }) {
   const url = `${profile.siteUrl}/writing/${a.slug}`;
   return (
     <Layout progress>
-      <Meta title={a.title} description={a.dek} path={`/writing/${a.slug}`} ogType="article" kicker={`Writing · ${a.minutes} min read`} noindex={a.draft} />
+      <Meta title={a.fullTitle} description={a.description} path={`/writing/${a.slug}`} ogType="article" kicker={`Writing · ${a.minutes} min read`} noindex={a.draft} />
       <Head>
         <meta property="article:published_time" content={a.date} />
         {a.updated ? <meta property="article:modified_time" content={a.updated} /> : null}
@@ -37,8 +37,8 @@ export default function Article({ article: a, newer, older }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "BlogPosting",
-              headline: a.title,
-              description: a.dek,
+              headline: a.fullTitle,
+              description: a.description,
               datePublished: a.date,
               dateModified: a.updated || a.date,
               url,

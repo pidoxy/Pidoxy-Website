@@ -36,7 +36,7 @@ function lastmod(files) {
 
 const shared = ["data/profile.js", "components/Layout.js"];
 const routes = [
-  { path: "/", priority: "1.0", files: ["pages/index.js", "data/home.js", "data/updates.js"] },
+  { path: "/", priority: "1.0", files: ["pages/index.js", "data/home.js", "data/updates.js", "content/writing"] },
   { path: "/about", priority: "0.9", files: ["pages/about.js", "data/experience.js", "data/honors.js", "data/press.js"] },
   { path: "/research", priority: "0.9", files: ["pages/research.js", "data/publications.js"] },
   { path: "/engineering", priority: "0.9", files: ["pages/engineering.js", "data/projects.js"] },
@@ -94,7 +94,7 @@ ${aboutProse.join("\n\n")}
 
 ${publications.map((p) => `- [${p.title}](${site}/research/${p.slug}): ${p.venue}, ${p.year}. ${p.status}. ${p.plain}`).join("\n")}
 
-${articles.length ? `## Writing\n\n${articles.map((a) => `- [${a.title}](${site}/writing/${a.slug}): ${a.dek}`).join("\n")}\n\n` : ""}## Current roles
+${articles.length ? `## Writing\n\n${articles.map((a) => `- [${a.fullTitle}](${site}/writing/${a.slug}): ${a.description}`).join("\n")}\n\n` : ""}## Current roles
 
 ${current.map((e) => `- ${e.role}, ${e.org} (${e.period})`).join("\n")}
 
@@ -135,11 +135,11 @@ const rss = `<?xml version="1.0" encoding="UTF-8"?>
 ${articles
   .map(
     (a) => `    <item>
-      <title>${xml(a.title)}</title>
+      <title>${xml(a.fullTitle)}</title>
       <link>${site}/writing/${a.slug}</link>
       <guid>${site}/writing/${a.slug}</guid>
       <pubDate>${new Date(`${a.date}T08:00:00Z`).toUTCString()}</pubDate>
-      <description>${xml(a.dek)}</description>
+      <description>${xml(a.description)}</description>
     </item>`
   )
   .join("\n")}

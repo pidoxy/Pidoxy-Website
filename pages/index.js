@@ -11,6 +11,8 @@ import { selectedWork, recognition, stage } from "../data/home";
 import { press } from "../data/press";
 import { updates } from "../data/updates";
 import { personJsonLd, websiteJsonLd, profilePageJsonLd } from "../data/seo";
+import { shortDate } from "../lib/formatDate";
+import { listArticles } from "../lib/writing";
 import styles from "../styles/Home.module.css";
 
 // Old single-page anchors → new routes (the hash never reaches the server,
@@ -37,7 +39,14 @@ const SOCIALS = [
 
 const STAMP_ROTATIONS = [-4, 3, -2, 4];
 
-export default function Home() {
+export function getStaticProps() {
+  const articles = listArticles()
+    .slice(0, 3)
+    .map(({ slug, fullTitle, dek, date, minutes }) => ({ slug, fullTitle, dek, date, minutes }));
+  return { props: { articles } };
+}
+
+export default function Home({ articles }) {
   useEffect(() => {
     const target = HASH_ROUTES[window.location.hash];
     if (target) window.location.replace(target);
@@ -186,13 +195,19 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── Writing ── */}
+      <section className={`container ${styles.sectionLg}`} aria-labelledby="writing-title">
+        <SectionHeader index="04" label="Writing" title="Written down." id="writing-title" link={{ href: "/writing", label: "All writing" }} />
+        <UpdateList items={articles.map((a) => ({ date: shortDate(a.date), kind: `${a.minutes} min read`, text: `${a.fullTitle} · ${a.dek}`, href: `/writing/${a.slug}` }))} />
+      </section>
+
       {/* ── Recently ── */}
       <section className={`container ${styles.sectionLg}`} aria-labelledby="recent-title">
-        <SectionHeader index="04" label="Recently" title="Recently." id="recent-title" link={{ href: "/research", label: "All news" }} />
+        <SectionHeader index="05" label="Recently" title="Recently." id="recent-title" link={{ href: "/research", label: "All news" }} />
         <UpdateList items={updates} />
       </section>
       <section className={`container ${styles.sectionLg}`} aria-labelledby="news-title">
-        <SectionHeader index="05" label="Press" title="In the news" id="news-title" link={{ href: "/about#press", label: "Coverage and mentions" }} />
+        <SectionHeader index="06" label="Press" title="In the news" id="news-title" link={{ href: "/about#press", label: "Coverage and mentions" }} />
         <UpdateList items={press.map(({ date, outlet, note, href }) => ({ date, kind: outlet, text: note, href }))} />
       </section>
     </Layout>

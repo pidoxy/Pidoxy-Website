@@ -29,7 +29,7 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 
 ## Writing
 
-- [2026](https://www.pidoxy.com/writing/2026): A year of classrooms, hackathons, research and very good company.
+- [2026, a year in review](https://www.pidoxy.com/writing/2026): Emmanuel Idoko looks back on 2026: teaching at the University of Lagos, building AidCare and Amebo, medical imaging research, and NeurIPS.
 - [When the evidence is the problem](https://www.pidoxy.com/writing/when-the-evidence-is-the-problem): We gave a medical AI similar past cases to learn from. Its reports got twice as good, and three in four of them contained a finding that belonged to someone else.
 
 ## Current roles

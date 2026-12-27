@@ -39,7 +39,7 @@ export default function Writing({ articles }) {
               name: "Emmanuel Idoko: Writing",
               url: `${profile.siteUrl}/writing`,
               author: { "@id": personId },
-              blogPost: articles.map((a) => ({ "@type": "BlogPosting", headline: a.title, datePublished: a.date, url: `${profile.siteUrl}/writing/${a.slug}` })),
+              blogPost: articles.map((a) => ({ "@type": "BlogPosting", headline: a.fullTitle, datePublished: a.date, url: `${profile.siteUrl}/writing/${a.slug}` })),
             }),
           }}
         />

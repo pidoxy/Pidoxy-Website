@@ -47,7 +47,7 @@ export default function Year2026({ article }) {
   const image = `${profile.siteUrl}/images/writing/2026/share.jpg`;
   return (
     <Layout progress overlay flushFooter>
-      <Meta title="2026, a year in review" description={article.dek} path="/writing/2026" ogType="article" image={image} noindex={article.draft} />
+      <Meta title={article.fullTitle} description={article.description} path="/writing/2026" ogType="article" image={image} noindex={article.draft} />
       <Head>
         <meta property="article:published_time" content={article.date} />
         <script
@@ -56,8 +56,8 @@ export default function Year2026({ article }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "BlogPosting",
-              headline: "2026, a year in review",
-              description: article.dek,
+              headline: article.fullTitle,
+              description: article.description,
               datePublished: article.date,
               dateModified: article.updated || article.date,
               url,
@@ -71,7 +71,7 @@ export default function Year2026({ article }) {
 
       <article className={`${articleFonts} ${y.page}`}>
         <header className={y.cover}>
-          <h1 className={y.srOnly}>2026</h1>
+          <h1 className={y.srOnly}>{article.fullTitle} by Emmanuel Idoko</h1>
           <div className={y.n1} aria-hidden="true">
             20
           </div>
