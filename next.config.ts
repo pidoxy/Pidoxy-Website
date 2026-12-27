@@ -51,6 +51,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
+      { source: "/fonts/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       {
         // Static images in /public: cache a day, revalidate in the background for a
         // week. Short enough that replacing a headshot/portrait still shows up fast.

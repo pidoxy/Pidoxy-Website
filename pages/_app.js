@@ -1,42 +1,16 @@
 import Head from "next/head";
 import Script from "next/script";
-import { Inter, Fraunces, JetBrains_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import "../styles/fonts.css";
 import "../styles/globals.css";
 
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const clarityProjectId = process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID;
 
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-sans",
-});
-
-// Display serif for headings. Only the default axes and the upright style are
-// loaded: extra axes (SOFT/WONK) balloon the files, and nothing on the site is
-// set in italic, so the italic file would be a wasted preload that delays LCP.
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  display: "swap",
-  style: ["normal"],
-  variable: "--font-serif",
-});
-
-// Labels, dates and statuses. Two weights only; not preloaded because it never
-// renders above the fold's largest element.
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["400", "500"],
-  variable: "--font-mono",
-  preload: false,
-});
-
 export default function App({ Component, pageProps }) {
   return (
-    <div className={`${inter.variable} ${fraunces.variable} ${mono.variable}`} style={{ fontFamily: "var(--sans)" }}>
+    <div className="site-fonts" style={{ fontFamily: "var(--sans)" }}>
       <Head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
