@@ -141,7 +141,8 @@
 /* On stage */
 .stage {
   display: grid;
-  grid-template-columns: minmax(0, 640px) minmax(0, 1fr);
+  /* The photo gives up width on small laptops so the column beside it fits. */
+  grid-template-columns: min(640px, 54%) minmax(0, 1fr);
   gap: 48px;
   align-items: center;
 }
@@ -163,6 +164,7 @@
 }
 .stageSide {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 28px;
 }
 .stamps {
@@ -188,7 +190,7 @@
 }
 .video {
   display: grid;
-  grid-template-columns: 224px 1fr;
+  grid-template-columns: minmax(0, 224px) minmax(0, 1fr);
   gap: 20px;
   align-items: center;
   padding-top: 24px;
