@@ -277,6 +277,13 @@ export default function Year2026({ article }) {
                   caption="20 August, “Designing Accessible AI for All”, held online."
                   sizes={HALF}
                 />
+                <p className={y.afterPhoto}>
+                  One room came looking for me. In June, an email arrived from The AI Colony Academy. I hadn&rsquo;t applied for anything. It said:
+                </p>
+                <p className={y.pull}>“I&rsquo;ve been following your work and was genuinely impressed by what you&rsquo;re building and sharing in the AI space.”</p>
+                <p>
+                  In a year of sending applications out, somebody had been reading along and thought of me. That was a beautiful one for me. A week later we spoke, and I went on to teach AI for Software Engineering to their first cohort.
+                </p>
               </div>
               <div>
                 <p>
@@ -335,7 +342,7 @@ export default function Year2026({ article }) {
                 Some doors closed this year, and I felt those more than I let on. I would have loved where they led.
               </p>
               <p>
-                <strong>I got this year instead, and I&rsquo;m not giving it back.</strong>
+                <strong>Still, I&rsquo;m grateful for the year I had.</strong>
               </p>
             </div>
             <p className={y.statement}>

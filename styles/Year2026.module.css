@@ -342,6 +342,14 @@
 .teaching .pull {
   margin-top: 36px;
 }
+.teaching .afterPhoto {
+  margin-top: 32px;
+}
+.teaching .afterPhoto + .pull {
+  margin: 28px 0 32px;
+  font-size: 28px;
+  line-height: 1.32;
+}
 .teaching .watch {
   margin-top: 28px;
   font-weight: 600;
