@@ -6,6 +6,7 @@ import { uiStyles as ui } from "../../components/ui";
 import { innerStyles as s } from "../../components/inner";
 import { profile } from "../../data/profile";
 import { personId } from "../../data/seo";
+import { articleFonts } from "../../lib/articleFonts";
 import { longDate, shortDate } from "../../lib/formatDate";
 import { listArticles } from "../../lib/writing";
 import w from "../../styles/Writing.module.css";
@@ -44,52 +45,54 @@ export default function Writing({ articles }) {
         />
       </Head>
 
-      <header className={`container ${w.indexHead}`}>
-        <h1 className="eyebrow">Writing</h1>
-        <p className={w.indexNote}>
-          Essays on how intelligent systems work, and where they break. <a href="/rss.xml">Follow by RSS</a>
-        </p>
-      </header>
+      <div className={`${articleFonts} ${w.type}`}>
+        <header className={`container ${w.indexHead}`}>
+          <h1 className="eyebrow">Writing</h1>
+          <p className={w.indexNote}>
+            Essays on how intelligent systems work, and where they break. <a href="/rss.xml">Follow by RSS</a>
+          </p>
+        </header>
 
-      <article className={`container ${w.lead}`}>
-        <Link href={`/writing/${lead.slug}`} className={w.leadLink}>
-          <h2 className={w.leadTitle}>{lead.title}</h2>
-          <p className={w.leadDek}>{lead.dek}</p>
-        </Link>
-        <p className={`mono ${w.byline}`}>
-          {lead.draft ? <Draft /> : null}
-          <time dateTime={lead.date}>{longDate(lead.date)}</time>
-          <span>{lead.minutes} min read</span>
-          {lead.topic ? <span>{lead.topic}</span> : null}
-        </p>
-      </article>
+        <article className={`container ${w.lead}`}>
+          <Link href={`/writing/${lead.slug}`} className={w.leadLink}>
+            <h2 className={w.leadTitle}>{lead.title}</h2>
+            <p className={w.leadDek}>{lead.dek}</p>
+          </Link>
+          <p className={`mono ${w.byline}`}>
+            {lead.draft ? <Draft /> : null}
+            <time dateTime={lead.date}>{longDate(lead.date)}</time>
+            <span>{lead.minutes} min read</span>
+            {lead.topic ? <span>{lead.topic}</span> : null}
+          </p>
+        </article>
 
-      {rest.length ? (
-        <section className={`container ${s.section}`} aria-labelledby="earlier">
-          <h2 id="earlier" className={ui.headingM}>
-            Earlier
-          </h2>
-          <ol className={w.list}>
-            {rest.map((a) => (
-              <li key={a.slug}>
-                <Link href={`/writing/${a.slug}`} className={w.row}>
-                  <time dateTime={a.date} className={`mono ${w.rowDate}`}>
-                    {shortDate(a.date)}
-                  </time>
-                  <span className={w.rowText}>
-                    <span className={w.rowTitle}>{a.title}</span>
-                    <span className={w.rowDek}>{a.dek}</span>
-                  </span>
-                  <span className={`mono ${w.rowTime}`}>
-                    {a.draft ? <Draft /> : null}
-                    {a.minutes} min
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
-      ) : null}
+        {rest.length ? (
+          <section className={`container ${s.section}`} aria-labelledby="earlier">
+            <h2 id="earlier" className={ui.headingM}>
+              Earlier
+            </h2>
+            <ol className={w.list}>
+              {rest.map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/writing/${a.slug}`} className={w.row}>
+                    <time dateTime={a.date} className={`mono ${w.rowDate}`}>
+                      {shortDate(a.date)}
+                    </time>
+                    <span className={w.rowText}>
+                      <span className={w.rowTitle}>{a.title}</span>
+                      <span className={w.rowDek}>{a.dek}</span>
+                    </span>
+                    <span className={`mono ${w.rowTime}`}>
+                      {a.draft ? <Draft /> : null}
+                      {a.minutes} min
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ) : null}
+      </div>
     </Layout>
   );
 }

@@ -128,7 +128,9 @@ function useReveal(key) {
   }, [key]);
 }
 
-export default function Layout({ children, progress = false }) {
+// `overlay` is for pages that open on a dark full-width cover: the header sits
+// on top of it in white until the page scrolls.
+export default function Layout({ children, progress = false, overlay = false }) {
   const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -190,7 +192,7 @@ export default function Layout({ children, progress = false }) {
         Skip to content
       </a>
 
-      <header className={`${styles.header} ${scrolled ? styles.headerScrolled : ""}`}>
+      <header className={`${styles.header} ${scrolled ? styles.headerScrolled : overlay && !menuOpen ? styles.headerOverlay : ""}`}>
         <div className={`container ${styles.headerInner}`}>
           <Link href="/" className={styles.wordmark} aria-label="Emmanuel Idoko, home">
             Emmanuel Idoko

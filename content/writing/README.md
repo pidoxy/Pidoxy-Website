@@ -20,6 +20,9 @@
    related: { label: The paper, title: When Retrieval Hurts, note: A line about it, href: /research/when-retrieval-hurts }
    ```
 
+   A piece with its own hand-made design, like `2026.md`, sets `page: true` and `minutes`,
+   and its content lives in `pages/writing/<name>.js`.
+
 3. Write below the second `---`. Put pictures in `public/images/writing/`.
 4. Preview with `npm run dev`. Drafts show there and never appear on the live site.
 
