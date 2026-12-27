@@ -129,8 +129,9 @@ function useReveal(key) {
 }
 
 // `overlay` is for pages that open on a dark full-width cover: the header sits
-// on top of it in white until the page scrolls.
-export default function Layout({ children, progress = false, overlay = false }) {
+// on top of it in white until the page scrolls. `flushFooter` is for pages that
+// end on a full-width picture: the footer meets it with no gap.
+export default function Layout({ children, progress = false, overlay = false, flushFooter = false }) {
   const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -265,7 +266,7 @@ export default function Layout({ children, progress = false, overlay = false }) 
         {children}
       </main>
 
-      <footer id="contact" className={`theme-dark ${styles.footer}`}>
+      <footer id="contact" className={`theme-dark ${styles.footer} ${flushFooter ? styles.footerFlush : ""}`}>
         <div className={styles.glow} aria-hidden="true" />
         <div className={`container ${styles.footerInner}`}>
           <div className={styles.cta}>

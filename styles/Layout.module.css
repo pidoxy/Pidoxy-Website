@@ -286,6 +286,9 @@
   overflow: hidden;
   margin-top: clamp(96px, 10vw, 128px);
 }
+.footerFlush {
+  margin-top: 0;
+}
 .glow {
   position: absolute;
   inset: -20% 10% auto -20%;

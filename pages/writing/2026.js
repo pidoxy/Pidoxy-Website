@@ -46,7 +46,7 @@ export default function Year2026({ article }) {
   const url = `${profile.siteUrl}/writing/2026`;
   const image = `${profile.siteUrl}/images/writing/2026/share.jpg`;
   return (
-    <Layout progress overlay>
+    <Layout progress overlay flushFooter>
       <Meta title="2026, a year in review" description={article.dek} path="/writing/2026" ogType="article" image={image} noindex={article.draft} />
       <Head>
         <meta property="article:published_time" content={article.date} />
