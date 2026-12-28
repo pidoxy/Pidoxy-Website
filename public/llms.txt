@@ -100,3 +100,4 @@ I teach AI for Software Engineering at The AI Colony and AI literacy at NITHub, 
 - Devpost: https://devpost.com/pidoxy
 - Hugging Face: https://huggingface.co/Pidoxy
 - YouTube: https://www.youtube.com/@pidoxy
+- Medium: https://medium.com/@pidoxy
