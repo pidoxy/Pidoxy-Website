@@ -330,6 +330,19 @@ export const projects = [
     ],
   },
   {
+    title: "AFM WECA Welfare CRM",
+    slug: "welfare-crm",
+    image: "/images/work/welfare-crm.svg",
+    group: "systems",
+    status: "Production Welfare Operations Platform",
+    summary:
+      "A branch-aware care platform connecting newcomer registration, caller assignments, contact outcomes and membership review. I worked across the NestJS backend and Next.js frontend to make follow-up ownership, role permissions and branch oversight agree across the system.",
+    tags: ["NestJS", "Next.js", "PostgreSQL", "Redis", "JWT", "RBAC"],
+    links: [
+      { label: "Read case study", href: "/engineering/welfare-crm", external: false },
+    ],
+  },
+  {
     title: "HabariPay (GTCO)",
     group: "systems",
     status: "Sep 2024 – present · day job",
@@ -377,19 +390,6 @@ export const projects = [
       "A national reporting and digital-library platform for 500+ AFCF users, automating compliance workflows, real-time chapter updates, and file publishing while cutting manual data-collation time by 75%.",
     tags: ["Node.js", "React", "Next.js", "PostgreSQL", "Workflow Automation"],
     links: [],
-  },
-  {
-    title: "AFM WECA Welfare CRM",
-    slug: "welfare-crm",
-    image: "/images/work/welfare-crm.svg",
-    group: "systems",
-    status: "Production Welfare Operations Platform",
-    summary:
-      "A branch-aware care platform connecting newcomer registration, caller assignments, contact outcomes and membership review. I worked across the NestJS backend and Next.js frontend to make follow-up ownership, role permissions and branch oversight agree across the system.",
-    tags: ["NestJS", "Next.js", "PostgreSQL", "Redis", "JWT", "RBAC"],
-    links: [
-      { label: "Read case study", href: "/engineering/welfare-crm", external: false },
-    ],
   },
 ];
 

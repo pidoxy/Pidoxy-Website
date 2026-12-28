@@ -296,7 +296,7 @@ export const caseStudies = {
         label: "The care workflow",
         rows: [
           { t: "Register", d: "Capture the newcomer in the correct branch, with the details needed for follow-up. Existing spreadsheet records can also be imported." },
-          { t: "Assign", d: "Give an eligible, activated team member responsibility for contact. Reassignment lets the welfare lead move work when circumstances change." },
+          { t: "Assign", d: "Give a caller from the branch responsibility for contact, even before they have a login. Reassignment lets the welfare lead move work when circumstances change." },
           { t: "Contact", d: "Work through To call, Retry and Reached views. Save the outcome and notes so the next person can see what has happened." },
           { t: "Review", d: "Bring attendance, care history and readiness into a membership review. An authorised user confirms conversion and group placement." },
           { t: "Oversee", d: "Use branch reports and the Weekly Brief to discuss unassigned work, outstanding follow-ups and the next actions." },
@@ -307,17 +307,19 @@ export const caseStudies = {
         label: "Access follows responsibility",
         body: [
           "Hiding a button is not an access boundary. Backend queries resolve the churches a user is allowed to see and reject requests outside that scope. Assignment-limited users receive only their assigned records, with the response filtered for that role.",
-          "The frontend uses permissions to shape navigation and actions around the same responsibilities. A pastor's workspace supports read-only oversight; a caller gets a focused call list; authorised welfare staff manage the operational steps. Platform administration adds cross-branch oversight without making every branch action relevant to every user.",
+          "The frontend uses permissions to shape navigation and actions around the same responsibilities. A pastor's workspace is mostly read-only, with groups and departments left editable; a caller gets a focused call list; authorised welfare staff manage the operational steps. Platform administration adds cross-branch oversight without making every branch action relevant to every user.",
+          "Newer roles follow the same pattern. A Group Leader sees only the people in the group they lead. IT Support can view a branch to troubleshoot it, but cannot change or export its records, and only a platform admin can grant that role.",
         ],
       },
       {
         id: "decisions",
         label: "Engineering decisions",
         rows: [
-          { t: "Activation before assignment", d: "An invitation does not mean someone can sign in and work. New assignments require an activated account, avoiding work being handed to a person who cannot access it." },
+          { t: "Assign before sign-up", d: "Some callers make follow-up calls before they have a login. A welfare lead can add them by name and assign newcomers straight away. When they accept an invitation, they claim that same record and keep their assignments. Deactivated accounts still cannot receive new work." },
           { t: "An attempt is not contact", d: "No answer, voicemail and text outcomes remain in Retry. Successful contact moves to Reached. A callback request preserves the pending work and records a note." },
           { t: "People and attempts differ", d: "Outreach totals count unique people; assignment views use the latest outreach record per person. This keeps repeated attempts from inflating the apparent number of people being cared for." },
           { t: "Failures need an ending", d: "Lists settle into data, an empty state or a visible error with Retry. Optional directory enrichment does not prevent the branch list from loading." },
+          { t: "Sessions protect care records", d: "The records are personal, so an unattended screen should not stay open. The app signs people out after five minutes without activity. Passwords expire after about six months, and the API refuses other requests until an expired one is changed." },
         ],
       },
       {
@@ -326,7 +328,7 @@ export const caseStudies = {
         body: [
           "The recorded August 2026 QA pass covered authentication, branch and assignment scope, route access, loading states, search and pagination. It documented fixes for a cross-origin authentication mismatch, inconsistent create permissions, and disagreements between person totals and outreach-record totals.",
           "That pass used a dataset containing 213 people, 212 newcomer records and 24 branch-team records. These describe the test snapshot, rather than current adoption or improved care outcomes. The historical QA report also records a successful 21-route frontend build; it is evidence for that release, not a claim about every later deployment.",
-          "Later maintenance tightened assignment eligibility and account activation. An October user manual documents the operational workflow, role-specific quick starts, phone use and troubleshooting, so the handover includes how to use the system as well as the implementation.",
+          "Later releases, through December 2026, let callers be assigned before they sign up, added the narrower roles and strengthened sign-in security. The October user manual has grown into a documentation site inside the app, with searchable guides for each role, so the handover includes how to use the system as well as the implementation.",
         ],
       },
       {
