@@ -61,6 +61,7 @@ export const personJsonLd = {
     profile.twitter,
     profile.devpost,
     profile.medium,
+    profile.substack,
     profile.youtube,
     profile.huggingface,
     profile.scholar,

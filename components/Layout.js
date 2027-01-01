@@ -32,6 +32,7 @@ const ELSEWHERE = [
   { label: "X", href: profile.twitter },
   { label: "YouTube", href: profile.youtube },
   { label: "Medium", href: profile.medium },
+  { label: "Substack", href: profile.substack },
   { label: "Devpost", href: profile.devpost },
   { label: "Hugging Face", href: profile.huggingface },
 ];

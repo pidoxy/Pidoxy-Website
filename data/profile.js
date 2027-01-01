@@ -15,6 +15,7 @@ export const profile = {
   twitter: "https://x.com/pidoxy_",
   devpost: "https://devpost.com/pidoxy",
   medium: "https://medium.com/@pidoxy",
+  substack: "https://pidoxy.substack.com",
   youtube: "https://www.youtube.com/@pidoxy",
   huggingface: "https://huggingface.co/Pidoxy",
   scholar: "https://scholar.google.com/citations?hl=en&user=hHEK0h0AAAAJ",
@@ -101,5 +102,6 @@ export const aboutFacts = {
     { label: "Hugging Face", href: "https://huggingface.co/Pidoxy" },
     { label: "YouTube", href: "https://www.youtube.com/@pidoxy" },
     { label: "Medium", href: "https://medium.com/@pidoxy" },
+    { label: "Substack", href: "https://pidoxy.substack.com" },
   ],
 };
